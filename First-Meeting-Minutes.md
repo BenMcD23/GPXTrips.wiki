@@ -1,6 +1,6 @@
 **Minutes – First Meeting**
 
-**Date: 08/02/2024**
+**Date:** 08/02/2024
 
 **Start Time:** 13:00
 
@@ -81,8 +81,8 @@ N/A
 
 # 8. Date and Time of Next Meeting
 
-Date: 12/02/2024
+**Date:** 12/02/2024
 
-Time: 14:00
+**Start Time:** 14:00
 
-Location:
+**Location:**
