@@ -85,4 +85,4 @@ N/A
 
 **Start Time:** 14:00
 
-**Location:**
+**Location:** Edward Boyle Library
