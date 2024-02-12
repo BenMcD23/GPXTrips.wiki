@@ -16,7 +16,7 @@ Developed by: James Parkes, Joseph Taylor, Jakub Orzolek, Benjamin McDonald, Han
 ## Jakub Orzolek
 
 - **Email:** sc22jo@leeds.ac.uk
-- **GitHub:** [janesmith](https://github.com/jakub-o)
+- **GitHub:** [jakub-o](https://github.com/jakub-o)
 
 ## James Parkes
 
