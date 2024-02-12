@@ -74,7 +74,7 @@ Actions arising from today's meeting:
 | 1           | 08/02/2024   | Fill out Belvins questionaire – Will combine into group next meeting | All | 12/02/2024 | In Progress |
 | 2           | 08/02/2024   | Setup Issue Tracker | James | 12/02/2024 | In Progress |
 | 3           | 08/02/2024   | Setup Wiki  | Fidele     | 12/02/2024 | In Progress |
-| 4           | 08/02/2024   | Look into testing framework | ? | 12/02/2024 | In Progress |
+| 4           | 08/02/2024   | Look into testing framework | All | 12/02/2024 | In Progress |
 
 # 7. Any Other Business (AOB)
 N/A
