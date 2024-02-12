@@ -1,4 +1,4 @@
-**Minutes – Sprint 1, Start**
+**Minutes – Sprint 1 - Start Of Sprint Meeting**
 
 **Date:** 12/02/2024
 
@@ -35,14 +35,14 @@
 Actions carried over from previous meeting(s):
 |             | Date         | Action      | Who        | Due          | Status      |
 | ----------- | ------------ | ----------- |----------- | ------------ | ----------- |
-| 1           | 08/02/2024   | Fill out Belvins questionaire – Will combine into group next meeting | All | 12/02/2024 | Completed |
+| 1           | 08/02/2024   | Fill out Belvins questionnaire – Will combine into group next meeting | All | 12/02/2024 | Completed |
 | 2           | 08/02/2024   | Setup Issue Tracker | James | 12/02/2024 | Completed |
 | 3           | 08/02/2024   | Setup Wiki  | Fidele     | 12/02/2024 | Completed |
 | 4           | 08/02/2024   | Look into testing framework | All | 12/02/2024 | Completed |
 
 # 4. Discussion of Progress / General Discussion
 ## Standup Meetings For Sprint
-Next standup - Thursday 15th 10:00
+* Next standup - Thursday 15th 10:00
 
 ## Development Pairs
 | Development Part | People |
@@ -52,28 +52,28 @@ Next standup - Thursday 15th 10:00
 | Database | James and Hansel |
 
 ## General Discussion
-Security - Hashed passwords, encrypt GPS data
-GPS data - find out how to put GPS data onto map
-Login - create login system
-Payment - Stripe
-Database - desgin and create interfaces - SQLalchemy
-UI design - make pelimary version
+* Security - Hashed passwords, encrypt GPS data
+* GPS data - find out how to put GPS data onto map
+* Login - create login system
+* Payment - Stripe
+* Database - design and create interfaces - SQLalchemy
+* UI design - make preliminary version
 
 # 5. Risks and Issues
-Hard to develop some parts in parallel, e.g. application side heavly depends on UI design.
-May not have a full MVP developed by end of sprint.
+* Hard to develop some parts in parallel, e.g. application side heavly depends on UI design.
+* May not have a full MVP developed by end of sprint.
 
 # 6. Actions Arising
 
 Actions arising from today's meeting:
 |             | Date         | Action      | Who        | Due          | Status      |
 | ----------- | ------------ | ----------- |----------- | ------------ | ----------- |
-| 1           | 12/02/2024 | Pleminary UI design | Joe, Fidele | 26/02/2024 | In Progress |
+| 1           | 12/02/2024 | Preliminary UI design | Joe, Fidele | 26/02/2024 | In Progress |
 | 2           | 12/02//2024 | Develop mapping GPS data onto map | Ben | 26/02/2024 | In Progress |
 | 3           | 12/02/2024 | Develop login and registration | Jakub | 26/02/2024 | In Progress |
-| 4           | 12/02/2024 | Look at stripe intergration | Jakub | 26/02/2024 | In Progress |
-| 5           | 12/02/2024 | Pleminary database design and interface | James, Hansel | 26/02/2024 | In Progress |
-| 6           | 12/02/2024 | Create general scafolld to build project on | James | 26/02/2024 | In Progress |
+| 4           | 12/02/2024 | Look at stripe integration | Jakub | 26/02/2024 | In Progress |
+| 5           | 12/02/2024 | Preliminary database design and interface | James, Hansel | 26/02/2024 | In Progress |
+| 6           | 12/02/2024 | Create general scaffold to build project on | James | 26/02/2024 | In Progress |
 
 # 7. Any Other Business (AOB)
 N/A
@@ -84,4 +84,4 @@ N/A
 
 **Start Time:** 
 
-**Location:** 
+**Location:**
