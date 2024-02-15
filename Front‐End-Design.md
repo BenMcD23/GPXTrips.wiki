@@ -6,7 +6,7 @@ This document outlines the wireframe design process undertaken by our team to de
 ## Design Process
 1. **Brainstorming and Ideation**: We began by brainstorming ideas and sketching rough wireframes individually. Each team member contributed their concepts for the website's layout and features.
 
-2. **Wireframe Creation**: Based on our initial sketches, we used wireframing tools such as MS Word and Figma, or Adobe XD to create digital wireframes. The sub-team assigned to front-end focused on creating some candidate designs.
+2. **Wireframe Creation**: Based on our initial sketches, we used wireframing tools such as MS Word and Figma,to create digital wireframes. The sub-team assigned to front-end focused on creating some candidate designs.
 
 3. **Review and Feedback**: We conducted a collaborative review session where we presented our wireframes to the team. We provided feedback on each other's designs, focusing on usability, functionality, and alignment with project goals.
 
