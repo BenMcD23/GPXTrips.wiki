@@ -1,4 +1,4 @@
-# GPS Trip Tracker Website Wireframe Design Process
+# Website Wireframe Design
 
 ## Introduction
 This document outlines the wireframe design process undertaken by our team to develop the GPS Trip Tracker website. We collaborated on creating candidate wireframes and merged them together to select the most suitable design for development.
