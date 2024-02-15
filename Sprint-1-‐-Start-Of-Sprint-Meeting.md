@@ -42,7 +42,6 @@ Actions carried over from previous meeting(s):
 
 # 4. Discussion of Progress / General Discussion
 ## Standup Meetings For Sprint
-* Next standup - Thursday 15th 10:00
 | Standup Number | Date | Time |
 | ----------- | ------------ | ---------- |
 | 1           | 15/02/2024 | 10:00 |
