@@ -1,7 +1,7 @@
 # Website Wireframe Design
 
 ## Introduction
-This document outlines the wireframe design process undertaken by our team to develop the GPS Trip Tracker website. We collaborated on creating candidate wireframes and merged them together to select the most suitable design for development.
+This document outlines the wireframe design process undertaken by our team to develop the front-end of our project. We collaborated on creating candidate wireframes and merged them together to select the most suitable design for development.
 
 ## Design Process
 1. **Brainstorming and Ideation**: We began by brainstorming ideas and sketching rough wireframes individually. Each team member contributed their concepts for the website's layout and features.
@@ -18,4 +18,4 @@ This document outlines the wireframe design process undertaken by our team to de
 ![Selected Wireframe](wiki_images/selected_wireframe.png)
 
 ## Conclusion
-Through collaboration and iterative design, we successfully developed a comprehensive wireframe for our GPS Trip Tracker website. This process enabled us to combine the best ideas from each team member and select a design that meets the project requirements effectively. Moving forward, we will use this wireframe as a blueprint for the website's development.
+Through collaboration and iterative design, we successfully developed a comprehensive wireframe for our website. This process enabled us to combine the best ideas from each team member and select a design that meets the project requirements effectively. Moving forward, we will use this wireframe as a blueprint for the website's development.
