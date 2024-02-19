@@ -12,3 +12,4 @@ Note: Passwords in the `password_hash` column are hashed using Werkzeug's hashin
 ![Method Interface](https://ucarecdn.com/3f929feb-3308-4e76-b330-20efdf88f18d/Screenshot20240219at134850.png)
 
 
+*Footnote: There is a possibility of adding a future entity, such as a `Purchases` table, to handle additional functionality related to user purchases.*
