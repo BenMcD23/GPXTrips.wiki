@@ -16,6 +16,7 @@ This document outlines the wireframe design process undertaken by our team to de
 
 ## Selected Wireframe
 ![Selected Wireframe](wiki_images/selected_wireframe.png)
+![Selected Wireframe](wiki_images/selected_wireframe.png)
 
 ## Conclusion
 Through collaboration and iterative design, we successfully developed a comprehensive wireframe for our website. This process enabled us to combine the best ideas from each team member and select a design that meets the project requirements effectively. Moving forward, we will use this wireframe as a blueprint for the website's development.
