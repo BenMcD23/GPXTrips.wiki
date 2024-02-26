@@ -3,8 +3,9 @@ Developed by: James Parkes, Joseph Taylor, Jakub Orzolek, Benjamin McDonald, Han
 
 ## Table of Contents
 - [Overview](#overview)
-- [Project Components](#project-components)
+- [Development Approach](#project-components)
 - [FAQs](#faqs)
+- [Group Members](#Group Members)
 
 ## Overview
 As part of our module COMP2913 Software Engineering Project, we have been tasked to design and implement an application that will be used by users to store and view their tracks (via GPX Files). The applicaiton will have two views, manager and user. The manager(s) will able to modify components of the application in order to keep meeting their business objectives. Users will have access to the interactive map, where they can view and share their journeys. 
@@ -34,7 +35,7 @@ As the system owner, you'll have access to tools to:
 We'll be developing a web application using Flask for the backend and a combination of CSS, JavaScript, and HTML for the frontend. This approach ensures a robust and user-friendly application, conforming to industry standards.
 
 ## FAQs
-- A: How do I access the system? R: "Once you access the main page of the application, navigate to the registration page. From there insert your details. Once you have registered return the login page and insert the information provided during registraiton."
+- Q: **How do I access the system?** R: "Once you access the main page of the application, navigate to the registration page. From there insert your details. Once you have registered return the login page and insert the information provided during registraiton."
 
 # Group Members
 
