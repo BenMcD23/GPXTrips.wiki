@@ -1,6 +1,6 @@
 ### Sprint 1 (12 Feb - 26 Feb)
 
-- [Pre-Sprint Meeting](Page1.md)
+- [Pre-Sprint Meeting](First Meeting Minutes.md)
 - [Planning Meeting](Subsection2.md)
 - [Stand-Up 1](Page2-1.md)
 - [Stand-Up 2](Page2-2.md)
