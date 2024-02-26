@@ -13,21 +13,15 @@ As part of our module COMP2913 Software Engineering Project, we have been tasked
 ## User Functionality
 
 For users, our application provides a top-class experience to:
-
-- **Register and Manage Subscriptions:** Easily sign-up and manage subscription plans on a weekly, monthly, or yearly basis.
-  
+- **Register and Manage Subscriptions:** Easily sign-up and manage subscription plans on a weekly, monthly, or yearly basis. 
 - **Upload GPS Data:** Share your journey experiences by uploading GPS data trails directly to the app (using a GPX Format-File).
-
 - **View Journeys on Map:** Visualize your journeys on an interactive map.
-
 - **Access Journey Statistics:** View information about your journeys with detailed statistics. (eg Distance Travelled etc).
 
 ## Owner/Manager Functionality
 
 As the system owner, you'll have access to tools to:
-
 - **Estimate Revenue:** Project revenue based on registered customers and subscription plans.
-
 - **Review Customer Data:** Get a comprehensive overview of all registered customers and their interaction with the app.
 
 ## Development Approach
