@@ -15,7 +15,8 @@ This document outlines the wireframe design process undertaken by our team to de
 5. **Merge and Selection**: After two rounds of iteration, we merged the most promising elements from each wireframe into a single composite design. We discussed the strengths and weaknesses of each component and collectively decided on the final design to proceed with.
 
 ## Selected Wireframe
-![Selected Wireframe](https://ucarecdn.com/772b9698-155c-4b0e-a08b-8a7631e46a24/Manager_View.png) (https://ucarecdn.com/b265ffb8-b686-49e6-a84b-bb996c0306aa/UserView.png)
+![Manager View](https://ucarecdn.com/772b9698-155c-4b0e-a08b-8a7631e46a24/Manager_View.png) 
+![User View](https://ucarecdn.com/b265ffb8-b686-49e6-a84b-bb996c0306aa/UserView.png)
 
 ## Conclusion
 Through collaboration and iterative design, we successfully developed a comprehensive wireframe for our website. This process enabled us to combine the best ideas from each team member and select a design that meets the project requirements effectively. Moving forward, we will use this wireframe as a blueprint for the website's development.
