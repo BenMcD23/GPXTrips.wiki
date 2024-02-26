@@ -58,7 +58,7 @@ Actions arising from today's meeting:
 | 2           |  26/02/2024  | Work on Manager Views to allow the Owner to view/edit information of the application | Fidele & Joe | 08/03/2024 | In Progress
 | 3           |  26/02/2024  | Verify GPX Files and file upload (no refresh) | Jakub | 08/03/2024 | In Progress
 | 4           |  26/02/2024  | Application code for manager statistics | Ben | 08/03/2024 | In Progress
-| 5           | 26/02/2024 | Minor tweaks for improving general security - Changes summarised on security (Issue tracker) | Ben | In Progress 
+| 5           | 26/02/2024 | Minor tweaks for improving general security - Changes summarised on security (Issue tracker) | 08/03/2024 | Ben | In Progress 
 
 # 7. Any Other Business (AOB)
 - Prioritising items of the Product Backlog to decide what needs to be completed by the end of this sprint.
