@@ -7,21 +7,21 @@ Developed by: James Parkes, Joseph Taylor, Jakub Orzolek, Benjamin McDonald, Han
 - [FAQs](#faqs)
 
 ## Overview
-As part of our module COMP2913 Software Engineering Project, we have been tasked to design and implement an application that will be used by users to store and view their tracks (via GPX Files). The applicaiton will have two views, manager and user. The manager(s) will be in charge of modifying bits in order to keep meeting their business objectives. Users will have access to the interactive map, where they can view and share their journeys. 
+As part of our module COMP2913 Software Engineering Project, we have been tasked to design and implement an application that will be used by users to store and view their tracks (via GPX Files). The applicaiton will have two views, manager and user. The manager(s) will able to modify components of the application in order to keep meeting their business objectives. Users will have access to the interactive map, where they can view and share their journeys. 
 
 ## User Functionality
 
-For users, our application provides a seamless experience to:
+For users, our application provides a top-class experience to:
 
-- **Register and Manage Subscriptions:** Easily sign up and manage subscription plans on a weekly, monthly, or yearly basis.
+- **Register and Manage Subscriptions:** Easily sign-up and manage subscription plans on a weekly, monthly, or yearly basis.
   
-- **Upload GPS Data:** Share your journey experiences by uploading GPS data trails directly to the app.
+- **Upload GPS Data:** Share your journey experiences by uploading GPS data trails directly to the app (using a GPX Format-File).
 
-- **View Journeys on Map:** Visualize your journeys on an interactive map for a rich and immersive experience.
+- **View Journeys on Map:** Visualize your journeys on an interactive map.
 
-- **Access Journey Statistics:** Gain insights into your journeys with detailed statistics like distance traveled and average speed.
+- **Access Journey Statistics:** View information about your journeys with detailed statistics. (eg Distance Travelled etc).
 
-## Owner Functionality
+## Owner/Manager Functionality
 
 As the system owner, you'll have access to tools to:
 
@@ -31,8 +31,10 @@ As the system owner, you'll have access to tools to:
 
 ## Development Approach
 
-We'll be developing a web application using Flask for the backend and a combination of CSS, JavaScript, and HTML for the frontend. This approach ensures a robust and user-friendly application while leveraging modern web technologies.
+We'll be developing a web application using Flask for the backend and a combination of CSS, JavaScript, and HTML for the frontend. This approach ensures a robust and user-friendly application, conforming to industry standards.
 
+##FAQs
+- A: How do I access the system? R: "Once you access the main page of the application, navigate to the registration page. From there insert your details. Once you have registered return the login page and insert the information provided during registraiton."
 
 # Group Members
 
