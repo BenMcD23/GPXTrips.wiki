@@ -1,4 +1,5 @@
-# Website Wireframe Design
+### Front End Design
+## Website Wireframe Design
 
 ## Introduction
 This document outlines the wireframe design process undertaken by our team to develop the front-end of our project. We collaborated on creating candidate wireframes and merged them together to select the most suitable design for development.
