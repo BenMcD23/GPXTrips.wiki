@@ -1,3 +1,8 @@
+### Planning & Desing
+- [Database Design](db_design.md)
+- [Front-End Design](front_end_design.md)
+
+
 ### Sprint 1 (12 Feb - 26 Feb)
 
 - [Pre-Sprint Meeting](First_Meeting.md)
