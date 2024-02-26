@@ -1,7 +1,7 @@
-### Subsection Title
+### Sprint 1 (12 Feb - 26 Feb)
 
-- [Page 1](Page1.md)
-- [Subsection 2](Subsection2.md)
-  - [Page 2.1](Page2-1.md)
-  - [Page 2.2](Page2-2.md)
-- [Page 3](Page3.md)
+- [Pre-Sprint Meeting](Page1.md)
+- [Planning Meeting](Subsection2.md)
+- [Stand-Up 1](Page2-1.md)
+- [Stand-Up 2](Page2-2.md)
+- [Review Meeting](Page3.md)
