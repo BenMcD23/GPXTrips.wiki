@@ -1,3 +1,4 @@
+### Database Design Documentantion
 ![UML Database Diagram](https://ucarecdn.com/f7716de7-7218-4418-841a-7e903f8ca979/Screenshot20240219at134255.png)
 
 User (id [PK], email, first_name, last_name, password_hash, subscription_id [FK], date_created)
