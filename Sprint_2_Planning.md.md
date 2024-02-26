@@ -43,6 +43,8 @@ N/A, Sprint 1 Terminated and Sprint 2 Starting.
 | Database | James and Hansel |
 
 # 5. Risks and Issues
+- Compatibility of Stripe API, we need it to integrate into the application without corrupting existing functionality.
+- Depelopment branches, we need to avoid having heavy dependencies on different part of development to avoid having to wait for certain parts to be completed first.
 
 # 6. Actions Arising
 
@@ -50,11 +52,13 @@ Actions arising from today's meeting:
 |             | Date         | Action      | Who        | Due          | Status      |
 | ----------- | ------------ | ----------- |----------- | ------------ | ----------- |
 | 1           |  26/02/2024  | Create a payment interface to allow user to choose their tariff | Hansel & James | 08/03/2024 | In Progress
-| 1           |  26/02/2024  | Work on Manager Views to allow the Owner to view/edit information of the application | Fidele & Joe | 08/03/2024 | In Progress
-| 1           |  26/02/2024  |  | Ben & Jakub | 08/03/2024 | In Progress
+| 2           |  26/02/2024  | Work on Manager Views to allow the Owner to view/edit information of the application | Fidele & Joe | 08/03/2024 | In Progress
+| 3           |  26/02/2024  | Encrypt and verify GPX Files and file upload (no refresh) | Jakub | 08/03/2024 | In Progress
+| 4           |  26/02/2024  | Application code for manager statistics | Ben | 08/03/2024 | In Progress
 
 
 # 7. Any Other Business (AOB)
+
 
 # 8. Date and Time of Next Meeting
 
