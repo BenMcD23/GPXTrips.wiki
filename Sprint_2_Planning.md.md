@@ -26,13 +26,21 @@
 # 2. Review of Minutes of Last Meeting
 
 # 3. Review of Actions from Previous Meetings
-
-Actions carried over from previous meeting(s):
-|             | Date        | Action      | Who         | When        | Status      |
-| ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-| 1           |             |             |             |             |             |
+N/A, Sprint 1 Terminated and Sprint 2 Starting.
 
 # 4. Discussion of Progress / General Discussion
+## Standup Meetings For Sprint
+| Standup Number | Date | Time |
+| ----------- | ------------ | ---------- |
+| 1           |  |  |
+| 2           |  | |
+
+## Development Pairs
+| Development Part | People |
+| ----------- | ------------ |
+| Application | Ben and Jakub |
+| UI design | Joe and Fidele |
+| Database | James and Hansel |
 
 # 5. Risks and Issues
 
