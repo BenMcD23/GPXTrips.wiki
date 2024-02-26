@@ -1,7 +1,14 @@
 Welcome to the team-project-team-17 wiki!
 Developed by: James Parkes, Joseph Taylor, Jakub Orzolek, Benjamin McDonald, Hansel D'Cruz, Fidele Sorgho.
 
+## Table of Contents
 
+- [Overview](#overview)
+- [Getting Started](#getting-started)
+- [Project Components](#project-components)
+- [Contributing Guidelines](#contributing-guidelines)
+- [Resources](#resources)
+- [FAQs](#faqs)
 
 
 
