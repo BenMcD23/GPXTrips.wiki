@@ -32,7 +32,7 @@ We'll be developing a web application using Flask in the following manner:
 - **Back-End**: We have chosen SQLAlchemy as our ORMM to handle our interactions with our database. It is very compatible with Flask, which influnced our decision.
 The combination of these technologies will produce an end-product which conforms to industry standard.
 
-We will be using an Extreme Programming (XP) approach to resolve our issue in the backlog. We partitioned the team into three sub-teams (made by 2 people) where each sub-team works in one the components listed above. This will enhance our development process as it will accomodate flexibility and adaptability, improved code quality due team collaboration.
+We will be using an Extreme Programming (XP) approach (more specifically Pair Programming) to resolve our issues in the backlog. We partitioned the team into three sub-teams (made by 2 people) where each sub-team works in one the components listed above. This will enhance our development process as it will accomodate flexibility and adaptability, improved code quality due team collaboration.
 
 ## FAQs
 - Q: **How do I access the system?** R: "Once you access the main page of the application, navigate to the registration page. From there insert your details. Once you have registered return the login page and insert the information provided during registraiton."
