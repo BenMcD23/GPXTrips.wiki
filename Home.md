@@ -33,7 +33,7 @@ As the system owner, you'll have access to tools to:
 
 We'll be developing a web application using Flask for the backend and a combination of CSS, JavaScript, and HTML for the frontend. This approach ensures a robust and user-friendly application, conforming to industry standards.
 
-##FAQs
+## FAQs
 - A: How do I access the system? R: "Once you access the main page of the application, navigate to the registration page. From there insert your details. Once you have registered return the login page and insert the information provided during registraiton."
 
 # Group Members
