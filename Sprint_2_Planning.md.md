@@ -1,4 +1,4 @@
-** Minutes – (Sprint 2, Planning Meeting) **
+**Minutes – Sprint 2 - Start Of Sprint Meeting**
 
 ** Date: 26/02/2024 ** 
 
