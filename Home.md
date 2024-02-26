@@ -3,9 +3,9 @@ Developed by: James Parkes, Joseph Taylor, Jakub Orzolek, Benjamin McDonald, Han
 
 ## Table of Contents
 - [Overview](#overview)
-- [Development Approach](#project-components)
+- [Development Approach](#development-approach)
 - [FAQs](#faqs)
-- [Group Members](#Group Members)
+- [Group Members](#group-members)
 
 ## Overview
 As part of our module COMP2913 Software Engineering Project, we have been tasked to design and implement an application that will be used by users to store and view their tracks (via GPX Files). The applicaiton will have two views, manager and user. The manager(s) will able to modify components of the application in order to keep meeting their business objectives. Users will have access to the interactive map, where they can view and share their journeys. 
