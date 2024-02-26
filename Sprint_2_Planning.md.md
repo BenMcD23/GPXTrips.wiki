@@ -24,6 +24,9 @@
 1. Date and Time of Next Meeting
 
 # 2. Review of Minutes of Last Meeting
+- All documentation for Sprint 1 has been completed.
+- Last push and merge into main has been done.
+- Ensure Minimum Viable Product (MVP) is available.
 
 # 3. Review of Actions from Previous Meetings
 N/A, Sprint 1 Terminated and Sprint 2 Starting.
@@ -32,8 +35,8 @@ N/A, Sprint 1 Terminated and Sprint 2 Starting.
 ## Standup Meetings For Sprint
 | Standup Number | Date | Time |
 | ----------- | ------------ | ---------- |
-| 1           |  |  |
-| 2           |  | |
+| 1           | 01/03/2024 | 11:00 |
+| 2           | wc 04/03/2024 | TBC |
 
 ## Development Pairs
 | Development Part | People |
@@ -58,12 +61,14 @@ Actions arising from today's meeting:
 
 
 # 7. Any Other Business (AOB)
-
+- Prioritising items of the Product Backlog to decide what needs to be completed by the end of this sprint.
+- Branches that can be deleted from the GitHub Repository.
+- Integration of all components
 
 # 8. Date and Time of Next Meeting
 
-**Date:** 
+**Date:** 01/03/2024
 
-**Start Time:** 
+**Start Time:** 11:00
 
-**Location:** 
+**Location:** MS Teams
