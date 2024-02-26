@@ -6,7 +6,7 @@
 
 **End Time: ** 
 
-**Location:Edward Boyle 8.03** 
+**Location:** Edward Boyle 8.03
 
 **Present:** Ben, Fidele, Hansel, Jakub, James, Joe
 
@@ -18,8 +18,8 @@
 
 # 1. Agenda
 
-1. 
-1. Actions arising
+1. Plan Sprint 2
+2. Delegate tasks into Extreme Programming teams
 1. Any Other Business
 1. Date and Time of Next Meeting
 
