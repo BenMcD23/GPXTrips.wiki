@@ -18,8 +18,8 @@
 
 # 1. Agenda
 
-1. Plan Sprint 2
-2. Delegate tasks into Extreme Programming teams
+1. Plan Sprint 2 and determine how the work is going to be split up.
+2. Delegate tasks into the XP teams
 1. Any Other Business
 1. Date and Time of Next Meeting
 
