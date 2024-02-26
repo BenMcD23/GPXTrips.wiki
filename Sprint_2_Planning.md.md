@@ -49,7 +49,7 @@ N/A, Sprint 1 Terminated and Sprint 2 Starting.
 Actions arising from today's meeting:
 |             | Date         | Action      | Who        | Due          | Status      |
 | ----------- | ------------ | ----------- |----------- | ------------ | ----------- |
-| 1           |              |             |            |              |             |
+| 1           |  26/02/2024  | Create a payment interface to allow user to choose their tariff | Hansel & James | 08/03/2024 | In Progress
 
 
 # 7. Any Other Business (AOB)
