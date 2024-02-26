@@ -1,10 +1,10 @@
 **Minutes – Sprint 2 - Start Of Sprint Meeting**
 
-** Date: 26/02/2024 ** 
+**Date:** 26/02/2024
 
-**Start Time:13:00 ** 
+**Start Time:** 13:00
 
-**End Time :** 
+**End Time: ** 
 
 **Location:Edward Boyle 8.03** 
 
@@ -14,7 +14,7 @@
 
 **Absent without Apologies:** N/A
 
-**Minutes: Fidele** 
+**Minutes:** Fidele
 
 # 1. Agenda
 
