@@ -4,7 +4,7 @@
 
 **Start Time:** 13:00
 
-**End Time: ** 
+**End Time:** 14:00
 
 **Location:** Edward Boyle 8.03
 
