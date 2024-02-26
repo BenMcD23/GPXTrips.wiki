@@ -1,6 +1,6 @@
-**Minutes – (Sprint, Start/End)**
+** Minutes – (Sprint 2, Planning Meeting) **
 
-**Date: 26/02/2024 ** 
+** Date: 26/02/2024 ** 
 
 **Start Time:13:00 ** 
 
