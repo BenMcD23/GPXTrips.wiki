@@ -32,7 +32,11 @@ As the system owner, you'll have access to tools to:
 
 ## Development Approach
 
-We'll be developing a web application using Flask for the backend and a combination of CSS, JavaScript, and HTML for the frontend. This approach ensures a robust and user-friendly application, conforming to industry standards.
+We'll be developing a web application using Flask in the following manner:
+- **Front-End**: We will use HTML, Javascript, JQuerys and AJAX to construct a user-friendly interface.
+- **Application**: Using the Python Flask framework, we will integrate the application using this modern and fast framework.
+- **Back-End**: We have chosen SQLAlchemy as our ORMM to handle our interactions with our database. It is very compatible with Flask, which influnced our decision.
+The combination of these technologies will produce an end-product which conforms to industry standard.
 
 ## FAQs
 - Q: **How do I access the system?** R: "Once you access the main page of the application, navigate to the registration page. From there insert your details. Once you have registered return the login page and insert the information provided during registraiton."
