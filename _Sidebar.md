@@ -1,4 +1,4 @@
-### Planning & Desing
+### Planning & Design
 - [Database Design](db_design.md)
 - [Front-End Design](front_end_design.md)
 
