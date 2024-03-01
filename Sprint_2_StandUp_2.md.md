@@ -37,6 +37,7 @@ Actions arising from today's meeting:
 | 3           |  26/02/2024  | Verify GPX Files and file upload (no refresh) | Jakub | 08/03/2024 | Completed
 | 4           |  26/02/2024  | Application code for manager statistics | Ben | 08/03/2024 | In Progress
 | 5           | 26/02/2024 | Minor tweaks for improving general security - Changes summarised on security (Issue tracker) | Ben | 08/03/2024 | Completed 
+| 6           | 26/02/2024 |Improve User page | Fidele | 08/03/2024 | Completed
 
 # 4. Discussion of Progress / General Discussion
 ## Standup Meetings For Sprint
