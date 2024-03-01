@@ -16,6 +16,10 @@ This document outlines the wireframe design process undertaken by our team to de
 5. **Merge and Selection**: After two rounds of iteration, we merged the most promising elements from each wireframe into a single composite design. We discussed the strengths and weaknesses of each component and collectively decided on the final design to proceed with.
 
 ## Selected Wireframe
+[Registration Screen.pdf](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/files/14463589/Registration.Screen.pdf)
+[Login + Landing Page (1).pdf](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/files/14463593/Login.%2B.Landing.Page.1.pdf)
+[Payment Plans Screen.pdf](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/files/14463594/Payment.Plans.Screen.pdf)
+Image Reference: https://yumove.co.uk/cdn/shop/articles/shutterstock_385235995.jpg?v=1626963307&width=2560
 ![Manager View](https://ucarecdn.com/772b9698-155c-4b0e-a08b-8a7631e46a24/Manager_View.png) 
 ![User View](https://ucarecdn.com/b265ffb8-b686-49e6-a84b-bb996c0306aa/UserView.png)
 
