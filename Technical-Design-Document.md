@@ -1,10 +1,27 @@
 # 1. Description of the Problem
 Give a brief (one paragraph) summary of the problem you are solving. Work to keep away from technical detail. Try instead to talk about this in terms of the problem as it pertains to your customers. At the end of reading this document, any team member should be able to understand the problem, how you intend to solve it, and who are the stakeholders.
 
-We need to design a system where end users can upload GPX files, which are then saved to their account. These GPX files can be 
+## Stakeholder 1 - User
+We need the design a system where end users can create an account and login. They then need to purchase a subscription to use the serviecs.
+
+The user can then upload GPX track files, which are then saved to their account. The user can then map these GPX tracks on a map.
+
+The user can also add other users as friends and then map their friends uploaded GPX tracks.
+
+## Stakeholder 2 - Manager/Owner
+The manager account must be able to access their own seperate manager page. 
+
+This page displays statiscis such as the revenue between the user's selected dates and the future estimated revenue.
+
+There is also another page, where the manager can look at the current users accounts, look at data tied to those accounts and do actions on the accounts. (THIS BIT MIGHT NEED TO CHANGE)
+
 
 2. Solution Requirements
 Briefly describe what is required of a solution which addresses the problem. Try to steer clear of the how (implementation detail) and concentrate on what is required any solution in order to address the problem outlined above.
+
+We need to create a web application, this application allows users to register an account. The users can then login and purchase a plan to use the website, the purchase plan page is the only page the user will be able to access other than the login an register page.
+
+After the user has purchased a plan, 
 
 3. Glossary
 Link to the service wide glossary, and define any new terms used in this document.
