@@ -4,7 +4,7 @@
 
 **Start Time:** 11:00
 
-**End Time:** 12:00
+**End Time:** 11:30
 
 **Location:** MS Teams
 
