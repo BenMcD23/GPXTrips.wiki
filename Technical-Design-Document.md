@@ -1,5 +1,5 @@
 # 1. Description of the Problem
-Give a brief (one paragraph) summary of the problem you are solving. Work to keep away from technical detail. Try instead to talk about this in terms of the problem as it pertains to your customers. At the end of reading this document, any team member should be able to understand the problem, how you intend to solve it, and who are the stakeholders.
+_Give a brief (one paragraph) summary of the problem you are solving. Work to keep away from technical detail. Try instead to talk about this in terms of the problem as it pertains to your customers. At the end of reading this document, any team member should be able to understand the problem, how you intend to solve it, and who are the stakeholders._
 
 ## Stakeholder 1 - User
 We need the design a system where end users can create an account and login. They then need to purchase a subscription to use the serviecs.
@@ -9,28 +9,45 @@ The user can then upload GPX track files, which are then saved to their account.
 The user can also add other users as friends and then map their friends uploaded GPX tracks.
 
 ## Stakeholder 2 - Manager/Owner
-The manager account must be able to access their own seperate manager page. 
+The manager account must be able to access their own seperate manager page(s). 
 
-This page displays statiscis such as the revenue between the user's selected dates and the future estimated revenue.
+One page is where the manager can display info about revenue, this includes past revenue and future estinamted revenue.
 
 There is also another page, where the manager can look at the current users accounts, look at data tied to those accounts and do actions on the accounts. (THIS BIT MIGHT NEED TO CHANGE)
 
 
-2. Solution Requirements
-Briefly describe what is required of a solution which addresses the problem. Try to steer clear of the how (implementation detail) and concentrate on what is required any solution in order to address the problem outlined above.
+# 2. Solution Requirements
+_Briefly describe what is required of a solution which addresses the problem. Try to steer clear of the how (implementation detail) and concentrate on what is required any solution in order to address the problem outlined above._
 
-We need to create a web application, this application allows users to register an account. The users can then login and purchase a plan to use the website, the purchase plan page is the only page the user will be able to access other than the login an register page.
+## Stakeholder 1 - User
+We need to create a web application, this application allows users to register an account. The users can then login and purchase a plan to use the website.
 
-After the user has purchased a plan, 
+While the user hasnt purchased a plan, the purchase plan page is the only page the user will be able to access other than the login an register page.
 
-3. Glossary
-Link to the service wide glossary, and define any new terms used in this document.
+After the user has purchased a plan, they can upload GPX track files and map them on the map. They can display multiple tracks on the page at the same time, including their friends tracks.
 
-4. Out of Scope (Non-goals)
-Explicitly call out what is not in scope (Sometimes articulating what you are not going to do is an easier way to define scope than to talk about what you are going to do.)
+On a user profile managment page the user can change/cancel their subsription, add friends (other stuff this page will do, dont know fully yet).
 
-5. Assumptions
-What are you assuming will be true or in place to make your solution successful?
+## Stakeholder 2 - Manager/Owner
+This section can only be acessed by 1 individual account.
+
+There will be a page where the manager can displays statiscis such as the revenue between the managers selected dates and the future estimated revenue.
+
+On another page, the manager will be able to access indiviual accounts and perform actions on the accounts, such as edit their details or delete the account entirely. (MIGHT CHANGE)
+
+## General
+Another reqiurement is security. Security needs to be ensured for the users protection and our protection as a paid product.
+(ADD MORE?)
+
+# 3. Out of Scope (Non-goals)
+_Explicitly call out what is not in scope (Sometimes articulating what you are not going to do is an easier way to define scope than to talk about what you are going to do.)_
+
+(GOING TO ADD THIS LATER, SEE WHAT WE ADD THAT WASNT IN THE BACKLOG/BRIEF)
+
+# 4. Assumptions
+_What are you assuming will be true or in place to make your solution successful?_
+
+(IDK, DELETE THIS BIT?)
 
 6. Solution
 Your solution goes here.
