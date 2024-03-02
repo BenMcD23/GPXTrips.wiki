@@ -2,18 +2,18 @@
 _Give a brief (one paragraph) summary of the problem you are solving. Work to keep away from technical detail. Try instead to talk about this in terms of the problem as it pertains to your customers. At the end of reading this document, any team member should be able to understand the problem, how you intend to solve it, and who are the stakeholders._
 
 ## Stakeholder 1 - User
-We need the design a system where end users can create an account and login. They then need to purchase a subscription to use the serviecs.
+We need the design a system where end users can create an account and login. They then need to purchase a subscription to use the services.
 
 The user can then upload GPX track files, which are then saved to their account. The user can then map these GPX tracks on a map.
 
 The user can also add other users as friends and then map their friends uploaded GPX tracks.
 
 ## Stakeholder 2 - Manager/Owner
-The manager account must be able to access their own seperate manager page(s). 
+The manager account must be able to access their own separate manager page(s). 
 
-One page is where the manager can display info about revenue, this includes past revenue and future estinamted revenue.
+One page is where the manager can display info about revenue, this includes past revenue and future estimated revenue.
 
-There is also another page, where the manager can look at the current users accounts, look at data tied to those accounts and do actions on the accounts. (THIS BIT MIGHT NEED TO CHANGE)
+There is also another page, where the manager can look at the current user’s accounts, look at data tied to those accounts and do actions on the accounts. (THIS BIT MIGHT NEED TO CHANGE)
 
 
 # 2. Solution Requirements
@@ -22,21 +22,21 @@ _Briefly describe what is required of a solution which addresses the problem. Tr
 ## Stakeholder 1 - User
 We need to create a web application, this application allows users to register an account. The users can then login and purchase a plan to use the website.
 
-While the user hasnt purchased a plan, the purchase plan page is the only page the user will be able to access other than the login an register page.
+While the user hasn’t purchased a plan, the purchase plan page is the only page the user will be able to access other than the login and register page.
 
-After the user has purchased a plan, they can upload GPX track files and map them on the map. They can display multiple tracks on the page at the same time, including their friends tracks.
+After the user has purchased a plan, they can upload GPX track files and map them on the map. They can display multiple tracks on the page at the same time, including their friends’ tracks.
 
-On a user profile managment page the user can change/cancel their subsription, add friends (other stuff this page will do, dont know fully yet).
+On a user profile management page the user can change/cancel their subscription, add friends (other stuff this page will do, don’t know fully yet).
 
 ## Stakeholder 2 - Manager/Owner
-This section can only be acessed by 1 individual account.
+This section can only be accessed by 1 individual account.
 
-There will be a page where the manager can displays statiscis such as the revenue between the managers selected dates and the future estimated revenue.
+There will be a page where the manager can displays statistics such as the revenue between the managers selected dates and the future estimated revenue.
 
-On another page, the manager will be able to access indiviual accounts and perform actions on the accounts, such as edit their details or delete the account entirely. (MIGHT CHANGE)
+On another page, the manager will be able to access individual accounts and perform actions on the accounts, such as edit their details or delete the account entirely. (MIGHT CHANGE)
 
 ## General
-Another reqiurement is security. Security needs to be ensured for the users protection and our protection as a paid product.
+Another requirement is security. Security needs to be ensured for the user’s protection and our protection as a paid product.
 (ADD MORE?)
 
 # 3. Out of Scope (Non-goals)
