@@ -1,4 +1,5 @@
 ### Planning & Design
+- [Technical Design Document](Technical_Design_Document.md)
 - [Database Design](db_design.md)
 - [Front-End Design](front_end_design.md)
 
