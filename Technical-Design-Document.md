@@ -49,20 +49,23 @@ _What are you assuming will be true or in place to make your solution successful
 
 (IDK, DELETE THIS BIT?)
 
-6. Solution
-Your solution goes here.
+5. Solution
+_Your solution goes here._
 
-Start by including a high level diagram and decompose from there. Please diagram (where possible) how your solution interacts with other subsystems and services (including sequence diagrams for complex interactions).
+_Start by including a high level diagram and decompose from there. Please diagram (where possible) how your solution interacts with other subsystems and services (including sequence diagrams for complex interactions)._
 
-Aim to answer:
+_Aim to answer:_
 
-What are you going to deliver?
-What are your upstream and downstream dependencies?
-How does it fit in to the broader service?
-How will it scale?
-What are the limits of your solution?
-How will you ensure fault tolerance and quick recovery after failure?
-How might your solution evolve to meet future requirements?
+_What are you going to deliver?_
+_What are your upstream and downstream dependencies?_
+_How does it fit in to the broader service?_
+_How will it scale?_
+_What are the limits of your solution?_
+_How will you ensure fault tolerance and quick recovery after failure?_
+_How might your solution evolve to meet future requirements?_
+
+![UML Component Diagram](https://ucarecdn.com/d1324022-4973-474e-a5b6-6d46afc962ca/-/preview/764x566/)
+
 7. Security Considerations
 What are the security implications of your solution? If your solution is large enough in scope to warrant its own threat model, please add it here, otherwise please describe how your solution impacts existing threat models.
 
