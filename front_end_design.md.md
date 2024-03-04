@@ -24,7 +24,7 @@ Image Reference: https://yumove.co.uk/cdn/shop/articles/shutterstock_385235995.j
 ![PP](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/364ef66b-f5e7-4c80-a703-f28f61395e4a)
 Image Reference: https://yumove.co.uk/cdn/shop/articles/shutterstock_385235995.jpg?v=1626963307&width=2560
 ### Manager View
-![Manager View](https://ucarecdn.com/772b9698-155c-4b0e-a08b-8a7631e46a24/Manager_View.png) 
+![Manager View](https://ucarecdn.com/7445b55a-df4b-4aa5-a100-efe0bbd1ea22/-/preview/1000x552/) 
 ### User View
 ![User View](https://ucarecdn.com/b265ffb8-b686-49e6-a84b-bb996c0306aa/UserView.png)
 
