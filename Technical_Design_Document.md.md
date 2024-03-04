@@ -67,6 +67,7 @@ _How might your solution evolve to meet future requirements?_
 ![UML Component Diagram](https://ucarecdn.com/e9c7c315-fcea-4dda-abfb-c49839470066/-/preview/764x566/)
 ## Implementation Diagram
 ![UML Implementation Diagram](https://ucarecdn.com/77bf31ae-d668-4dfe-8d43-2c263950cd44/-/preview/654x261/)
+
 The manager view is displayed by logging in with the manager login.
 
 (MAYBE ADD SEQUENCE DIAGRAM)
@@ -82,7 +83,7 @@ To ensure quick recovery after faults, we are unit testing integral parts of the
 The solution can evolve for future use. New functionality could be added in the future due to us commenting our code thoroughly and writing any documentation for complex functions.
 
 # 7. Security Considerations
-What are the security implications of your solution? If your solution is large enough in scope to warrant its own threat model, please add it here, otherwise please describe how your solution impacts existing threat models.
+_What are the security implications of your solution? If your solution is large enough in scope to warrant its own threat model, please add it here, otherwise please describe how your solution impacts existing threat models._
 
 There are a few security considerations in the application. 
 
