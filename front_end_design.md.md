@@ -29,6 +29,11 @@ Image Reference: https://yumove.co.uk/cdn/shop/articles/shutterstock_385235995.j
 ![](https://ucarecdn.com/ac94cf12-7041-48b4-a1b6-1e5947998cd9/-/preview/1000x551/)
 ### User View
 ![User View](https://ucarecdn.com/b265ffb8-b686-49e6-a84b-bb996c0306aa/UserView.png)
+### My Profile Page
+<img width="1008" alt="Open My Profile Page jpeg" src="https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/89ba73d5-92c7-4133-910f-cdc0573f45ea">
+<img width="1008" alt="Open My Profile Page 2 jpeg" src="https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/d6440a07-dbfe-4a47-b9ec-f5e9d48407bf">
+Image Reference: https://en.wikipedia.org/wiki/File:Manchester_Street_Plan_2011.jpg
+
 
 ## Conclusion
 Through collaboration and iterative user interface prototyping, we successfully developed a comprehensive set of wireframe models for our website. This process enabled us to combine the best ideas from each team member and select a design that meets the project requirements effectively. Moving forward, we will use these wireframes as a blueprint for the website's development.
