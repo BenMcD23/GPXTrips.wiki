@@ -49,7 +49,7 @@ _What are you assuming will be true or in place to make your solution successful
 
 (IDK, DELETE THIS BIT?)
 
-5. Solution
+# 5. Solution
 _Your solution goes here._
 
 _Start by including a high level diagram and decompose from there. Please diagram (where possible) how your solution interacts with other subsystems and services (including sequence diagrams for complex interactions)._
@@ -63,47 +63,67 @@ _How will it scale?_
 _What are the limits of your solution?_
 _How will you ensure fault tolerance and quick recovery after failure?_
 _How might your solution evolve to meet future requirements?_
+## Component Diagram
+![UML Component Diagram](https://ucarecdn.com/e9c7c315-fcea-4dda-abfb-c49839470066/-/preview/764x566/)
+## Implementation Diagram
+![UML Implementation Diagram](https://ucarecdn.com/77bf31ae-d668-4dfe-8d43-2c263950cd44/-/preview/654x261/)
+The manager view is displayed by logging in with the manager login.
 
-![UML Component Diagram](https://ucarecdn.com/d1324022-4973-474e-a5b6-6d46afc962ca/-/preview/764x566/)
+(MAYBE ADD SEQUENCE DIAGRAM)
 
-7. Security Considerations
+The solution is a web-based solution. We are using flask to build the web application, with a SQL-alchemy database.
+
+We aren’t sure about the scalability of the application. The database will most likely be the main bottleneck to scale the system. We believe that the system will be able to handle at least a few thousand users, but in the future, we may have to consider migrating the database to a more efficient system if our user base grows.
+
+Now there are some limits to the solution. Such as the user friending system doesn’t allow the user being friended to accept or deny it. So, when a user adds another user they can see all their uploaded tracks, with no restriction.
+
+To ensure quick recovery after faults, we are unit testing integral parts of the system after each merge onto the main branch. These tests happen automatically after pull request. This ensures new code hasn’t broken old, working code.
+
+The solution can evolve for future use. New functionality could be added in the future due to us commenting our code thoroughly and writing any documentation for complex functions.
+
+# 7. Security Considerations
 What are the security implications of your solution? If your solution is large enough in scope to warrant its own threat model, please add it here, otherwise please describe how your solution impacts existing threat models.
 
-8. Cost Analysis
-A high level analysis of the costs that will be incurred in running your chosen solution on a day-to-day basis.
+There are a few security considerations in the application. 
 
-9. Cross-region Considerations
-If applicable, how does your solution optimize or is compatible with cross-region requirements. This includes data transfer costs between regions, availability of the service in different data centers, latency issues, etc.
+First is the use of Cross Site Request Forgery (CSRF), this is used for all our forms to make them secure. This is done by using the flask-forms module.
 
-10. Operational Readiness Considerations
-Discuss how your solution will support operational excellence, ensuring customer satisfaction with a frugal level of support.
+We are also using flask-talisman to ensure the correct HTTP headers are enforced for every user that connects to the application, protecting us as the web server and the user.
 
-Aim to answer:
+# 8. Operational Readiness Considerations
+_Discuss how your solution will support operational excellence, ensuring customer satisfaction with a frugal level of support._
 
-How your chosen solution will be deployed?
-What metrics and alarms will be key to monitoring the health of your solution?
-How are your solution limits enforced?
-Will there be any throttling or blacklisting mechanisms in place?
-Will there be any data recovery mechanisms in place?
-If this is a multi-tenant solution, how are you dealing with noisy neighbor issues?
-How will your solution be debugged when problems occur?
-How will your solution recover in case of a brown-out?
-Are there any operational tools required for your solution?
-11. Risks and Open Issues
-If there are any risks or unknowns, list them here. Are there any open questions which could impact your design for which you do not currently have answers? How are you going to get answers? Will any required team members be loaned to other teams during the time slated for implementation? Are all of required dependencies available in all the regions you need them? What are the one way doors, and are we sure we want to go through them?
+_Aim to answer:_
 
-12. Solutions considered and discarded
-What alternatives have you have considered and discarded? Why don’t these work? Be brief, linking to other documents for details is ok, but always provide a summary inline.
+_How your chosen solution will be deployed?_
+_What metrics and alarms will be key to monitoring the health of your solution?_
+_How are your solution limits enforced?_
+_Will there be any throttling or blacklisting mechanisms in place?_
+_Will there be any data recovery mechanisms in place?_
+_If this is a multi-tenant solution, how are you dealing with noisy neighbour issues?_
+_How will your solution be debugged when problems occur?_
+_How will your solution recover in case of a brown-out?_
+_Are there any operational tools required for your solution?_
+_11. Risks and Open Issues_
+_If there are any risks or unknowns, list them here. Are there any open questions which could impact your design for which you do not currently have answers? How are you going to get answers? Will any required team members be loaned to other teams during the time slated for implementation? Are all of required dependencies available in all the regions you need them? What are the one way doors, and are we sure we want to go through them?_
 
-Only alternative solutions that an impartial observer would deem credible need be documented.
+# 9. Solutions considered and discarded
+_What alternatives have you have considered and discarded? Why don’t these work? Be brief, linking to other documents for details is ok, but always provide a summary inline._
 
-If an alternative solution is not appropriate now, but may be in the future, please discuss potential migration paths.
+_Only alternative solutions that an impartial observer would deem credible need be documented._
 
-13. Work Required
-Include a high level breakdown of the work required to implement your proposed solution, including t-shirt size estimates (S, M, XL) where appropriate. Also, specifically call out if this solution requires resources from other teams to be completed (away teams, dependencies etc.)
+_If an alternative solution is not appropriate now, but may be in the future, please discuss potential migration paths._
 
-14. High-level Test Plan
-At a high level, describe how your chosen solution be tested.
+(SHOULD WE HAVE THIS?)
 
-15. References
-Links to any other documents that may be relevant, or sources you wish to cite.
+# 10. Work Required
+_Include a high level breakdown of the work required to implement your proposed solution, including t-shirt size estimates (S, M, XL) where appropriate. Also, specifically call out if this solution requires resources from other teams to be completed (away teams, dependencies etc.)_
+
+The general work required for the system in order:
+1. Creating the user side front end HTML/CSS/JavaScript.
+1. Creating the database, so we can implement login system/upload GPX.
+1. Implementing the login system (bring together front-end design + database).
+1. Implementing the GPX file upload + mapping the GPX tracks.
+1. Creating the manager front end HTML/CSS/JavaScript.
+1. Making the manager view only accessible to manager.
+1. Implementing the statistics and other information into the manager front end (database).
