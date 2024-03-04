@@ -26,6 +26,7 @@ Image Reference: https://yumove.co.uk/cdn/shop/articles/shutterstock_385235995.j
 ### Manager View
 ![Manager View](https://ucarecdn.com/7445b55a-df4b-4aa5-a100-efe0bbd1ea22/-/preview/1000x552/)
 ![](https://ucarecdn.com/4a82ac44-54a2-46d2-bba8-03d8b47eac03/-/preview/1000x552/)
+![](https://ucarecdn.com/ac94cf12-7041-48b4-a1b6-1e5947998cd9/-/preview/1000x551/)
 ### User View
 ![User View](https://ucarecdn.com/b265ffb8-b686-49e6-a84b-bb996c0306aa/UserView.png)
 
