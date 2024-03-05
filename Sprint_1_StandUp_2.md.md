@@ -1,12 +1,12 @@
-**Minutes – Sprint 1 - 2nd Standup**
+**Minutes – Sprint 2 - Start Of Sprint Meeting**
 
-**Date:** 19/02/2024
+**Date:** 01/03/2024
 
-**Start Time:** 14:00
+**Start Time:** 11:00
 
-**End Time:** 14:30
+**End Time:** 11:30
 
-**Location:** Bragg Building
+**Location:** MS Teams
 
 **Present:** Ben, Fidele, Hansel, Jakub, James, Joe
 
@@ -14,59 +14,65 @@
 
 **Absent without Apologies:** N/A
 
-**Minutes:** Ben
+**Minutes:** Fidele
 
 # 1. Agenda
 
-1. Decide time for Sprint 1 review
-1. Merge code
-1. Actions arising
-1. Any Other Business
-1. Date and Time of Next Meeting
+1. Assess and evaluate current progress on Sprint 2.
+2. Delegate tasks into the pair-programming teams.
+3. Any Other Business.
+4. Date and Time of Next Meeting.
 
 # 2. Review of Minutes of Last Meeting
-* Stripe seems like a good solution for payment. Going to integrate next sprint.
-* UI has good progress, now need to make it functional (login system, map display GPX).
-* Can upload GPX files and display on map.
+- Payment system has been completed using Stripe API.
+- CI/CD Pipelines maintenance for Sprint 2.
+- Design for Manager View and team-decisions on what can be finished for Sprint 2 and what to leave for Sprint 3.
 
 # 3. Review of Actions from Previous Meetings
-
-Actions carried over from previous meeting(s):
+Actions arising from today's meeting:
 |             | Date         | Action      | Who        | Due          | Status      |
 | ----------- | ------------ | ----------- |----------- | ------------ | ----------- |
-| 1           | 12/02/2024 | Look at stripe integration | James, Ben | 19/02/2024 | Been looked at, need preliminary integration, moved to sprint 2 |
-| 2           | 15/02/2024 | Develop basic UI from draw up | Joe, Fidele | 19/02/2024 | Some pages completed |
-| 3           | 15/02/2024 | Database minor tweaks | James, Hansel | 19/02/2024 | Completed | 
-| 4           | 15/02/2024 | Allow user to upload GPX files, save in database, display on map | Ben | 19/02/2024 | Completed |
-| 5           | 15/02/2024 | Develop verification for uploaded GPX files, check they are valid GPX files | Jakub | 19/02/2024 | Move forward to sprint 2 |
+| 1           |  26/02/2024  | Create a payment interface to allow user to choose their tariff | Hansel & James | 08/03/2024 | Completed
+| 2           |  26/02/2024  | Work on Manager Views to allow the Owner to view/edit information of the application | Fidele & Joe | 08/03/2024 | In Progress
+| 3           |  26/02/2024  | Verify GPX Files and file upload (no refresh) | Jakub | 08/03/2024 | Completed
+| 4           |  26/02/2024  | Application code for manager statistics | Ben | 08/03/2024 | In Progress
+| 5           | 26/02/2024 | Minor tweaks for improving general security - Changes summarised on security (Issue tracker) | Ben | 08/03/2024 | Completed 
+| 6           | 26/02/2024 |Improve User page | Fidele | 08/03/2024 | Completed
 
 # 4. Discussion of Progress / General Discussion
-* Start to merge code.
-* Need to check accessibility for website.
-* Login and map needs to be integrated.
-* Auto testing when push's are made.
+## Standup Meetings For Sprint
+| Standup Number | Date | Time |
+| ----------- | ------------ | ---------- |
+| 2           | 05/03/2024 | 15:00 |
+
+## Development Pairs
+| Development Part | People |
+| ----------- | ------------ |
+| Application | Ben and Jakub |
+| UI design | Joe and Fidele |
+| Database | James and Hansel |
 
 # 5. Risks and Issues
-* Currently not a lot of testing, but due to there not being many components fully integrated.
+- Compatibility of Stripe API, we need it to integrate into the application without corrupting existing functionality.
+- Depelopment branches, we need to avoid having heavy dependencies on different part of development to avoid having to wait for certain parts to be completed first.
 
 # 6. Actions Arising
 
 Actions arising from today's meeting:
 |             | Date         | Action      | Who        | Due          | Status      |
 | ----------- | ------------ | ----------- |----------- | ------------ | ----------- |
-| 1           | 19/02/2024 | Accessibility testing for website | Joe, Fidele | 29/02/2024 | In Progress |
-| 2           | 19/02/2024 | Integrate login system | Jakub | 29/02/2024 | In Progress |
-| 3           | 19/02/2024 | Integrate GPX files being saved to user and being able to show on map | Ben | 29/02/2024 | In Progress |
-| 4           | 19/02/2024 | Write up Belbin CWK 1 | James, Hansel | 29/02/2024 | In Progress | 
-| 5           | 19/02/2024 | Setup GitHub actions auto testing for Python | Ben | 29/02/2024 | In Progress |
+| 1           |  26/02/2024  | Work on Manager Views to allow the Owner to view/edit information of the application | Fidele & Joe | 08/03/2024 | In Progress
+| 2         |  26/02/2024  | Application code for manager statistics | Ben & Jakub | 08/03/2024 | In Progress
+| 3         |  26/02/2024  | Front-End Integration of the payment system | Hansel & James | 08/03/2024 | In Progress
 
 # 7. Any Other Business (AOB)
-
+- Re-define what definately needs to be completed by the end of this sprint.
+- Integration of all components (merging) at the next stand-up.
 
 # 8. Date and Time of Next Meeting
 
-**Date:** 23/02/2024
+**Date:** 05/03/2024
 
-**Start Time:** 11:00
+**Start Time:** 15:00
 
-**Location:**
+**Location:** Edward Boyle 8.11
