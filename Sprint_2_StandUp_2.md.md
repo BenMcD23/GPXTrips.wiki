@@ -18,9 +18,9 @@
 
 # 1. Agenda
 
-1. Assess and evaluate current progress on Sprint 2.
+1. Evaluate current progress on Sprint 2.
 2. Delegate tasks into the pair-programming teams.
-3. Any Other Business.
+3. Book slot for sprint review with the staff.
 4. Date and Time of Next Meeting.
 
 # 2. Review of Minutes of Last Meeting
@@ -32,18 +32,11 @@
 Actions arising from today's meeting:
 |             | Date         | Action      | Who        | Due          | Status      |
 | ----------- | ------------ | ----------- |----------- | ------------ | ----------- |
-| 1           |  26/02/2024  | Create a payment interface to allow user to choose their tariff | Hansel & James | 08/03/2024 | Completed
-| 2           |  26/02/2024  | Work on Manager Views to allow the Owner to view/edit information of the application | Fidele & Joe | 08/03/2024 | In Progress
-| 3           |  26/02/2024  | Verify GPX Files and file upload (no refresh) | Jakub | 08/03/2024 | Completed
-| 4           |  26/02/2024  | Application code for manager statistics | Ben | 08/03/2024 | In Progress
-| 5           | 26/02/2024 | Minor tweaks for improving general security - Changes summarised on security (Issue tracker) | Ben | 08/03/2024 | Completed 
-| 6           | 26/02/2024 |Improve User page | Fidele | 08/03/2024 | Completed
+| 1           |  26/02/2024  | Work on Manager Views to allow the Owner to view/edit information of the application | Fidele & Joe | 08/03/2024 | Completed
+| 2         |  05/03/2024  | Application code for manager statistics | Ben & Jakub | 08/03/2024 | In Progress
+| 3         |  26/02/2024  | Front-End Integration of the payment system | Hansel & James | 08/03/2024 | Completed
 
 # 4. Discussion of Progress / General Discussion
-## Standup Meetings For Sprint
-| Standup Number | Date | Time |
-| ----------- | ------------ | ---------- |
-| 2           | 05/03/2024 | 15:00 |
 
 ## Development Pairs
 | Development Part | People |
@@ -61,9 +54,7 @@ Actions arising from today's meeting:
 Actions arising from today's meeting:
 |             | Date         | Action      | Who        | Due          | Status      |
 | ----------- | ------------ | ----------- |----------- | ------------ | ----------- |
-| 1           |  26/02/2024  | Work on Manager Views to allow the Owner to view/edit information of the application | Fidele & Joe | 08/03/2024 | In Progress
-| 2         |  26/02/2024  | Application code for manager statistics | Ben & Jakub | 08/03/2024 | In Progress
-| 3         |  26/02/2024  | Front-End Integration of the payment system | Hansel & James | 08/03/2024 | In Progress
+
 
 # 7. Any Other Business (AOB)
 - Re-define what definately needs to be completed by the end of this sprint.
@@ -71,8 +62,8 @@ Actions arising from today's meeting:
 
 # 8. Date and Time of Next Meeting
 
-**Date:** 05/03/2024
+**Date:**
 
-**Start Time:** 15:00
+**Start Time:**
 
-**Location:** Edward Boyle 8.11
+**Location:**
