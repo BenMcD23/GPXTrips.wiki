@@ -24,7 +24,7 @@
 4. Date and Time of Next Meeting.
 
 # 2. Review of Minutes of Last Meeting
-- Payment system has been completed using Stripe API.
+- Payment system in progress.
 - CI/CD Pipelines maintenance for Sprint 2.
 - Design for Manager View and team-decisions on what can be finished for Sprint 2 and what to leave for Sprint 3.
 
