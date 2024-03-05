@@ -1,4 +1,4 @@
-**Minutes – Sprint 2 - Start Of Sprint Meeting**
+**Minutes – Sprint 2 - StandUp 1**
 
 **Date:** 01/03/2024
 
