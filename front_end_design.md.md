@@ -1,5 +1,4 @@
-### Front End Design
-## Website Wireframe Design
+# Front End Design
 
 ## Introduction
 This document outlines the wireframe design process undertaken by the front-end team (Joe and Fidele) during the first sprint to develop the front-end of our project. We individually created candidate wireframes and merged them together to select the most suitable design for development based on an accessibility, responsive design and feature basis.
