@@ -1,4 +1,4 @@
-**Minutes – Sprint 2 - StandUp 1**
+**Minutes – Sprint 2 - 1st StandUp**
 
 **Date:** 01/03/2024
 
