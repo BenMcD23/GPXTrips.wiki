@@ -56,7 +56,7 @@ Merging some development branches and starting to integrate components.
 Actions arising from today's meeting:
 |             | Date         | Action      | Who        | Due          | Status      |
 | ----------- | ------------ | ----------- |----------- | ------------ | ----------- |
-|1| 05/03/2024 | 
+NA 
 
 # 7. Any Other Business (AOB)
 - Re-define what definately needs to be completed by the end of this sprint.
