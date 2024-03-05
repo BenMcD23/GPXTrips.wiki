@@ -1,12 +1,12 @@
 **Minutes – Sprint 2 - Start Of Sprint Meeting**
 
-**Date:** 01/03/2024
+**Date:** 05/03/2024
 
-**Start Time:** 11:00
+**Start Time:** 15:00
 
-**End Time:** 11:30
+**End Time:** 
 
-**Location:** MS Teams
+**Location:** Eddy Boyle 8.11
 
 **Present:** Ben, Fidele, Hansel, Jakub, James, Joe
 
