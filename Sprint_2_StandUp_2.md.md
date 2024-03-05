@@ -64,8 +64,8 @@ NA
 
 # 8. Date and Time of Next Meeting
 
-**Date: 08/03/2024 **
+**Date: 08/03/2024**
 
-**Start Time: 11:00 **
+**Start Time: 11:00**
 
-**Location: Laidlaw Library Room 4 **
+**Location: Laidlaw Library Room 4**
