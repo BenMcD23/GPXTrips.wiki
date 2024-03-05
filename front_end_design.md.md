@@ -1,13 +1,15 @@
 # Front End Design
 
 ## Table of Contents
-- [Introduction](##Introduction)
-- [Design Process](##Design-Process)
+- [Introduction](#Introduction)
+- [Design Process](#Design-Process)
+- [Wireframes](#Wireframes)
+- [Conclusion](#Conclusion)
 
-## Introduction
+# Introduction
 This document outlines the wireframe design process undertaken by the front-end team (Joe and Fidele) during the first sprint to develop the front-end of our project. We individually created candidate wireframes and merged them together to select the most suitable design for development based on an accessibility, responsive design and feature basis.
 
-## Design Process
+# Design Process
 1. **Brainstorming and Ideation**: We began by brainstorming ideas and sketching rough wireframes individually. Both Joe and Fidele created a wireframe design for each page, allowing both of them to contribute their own ideas for the website's layout and features. 
  
 2. **Wireframe Creation**: Based on a list of required features, we used wireframing tools such as MS Word, Figma and Freeform to create detailed, digital wireframes.
