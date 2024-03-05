@@ -16,20 +16,23 @@ This document outlines the wireframe design process undertaken by the front-end 
 5. **Merge and Selection**: After two rounds of iteration, we merged the most promising elements from each wireframe into a single composite design for each individual page. The result of this can be seen below.
 
 ## Selected Wireframes
-### Registration Page
+### Sprint 1
+#### Registration Page
 ![Registration Page](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/cefd368f-8060-4237-9da1-ebd666c08cd5)
 Image Reference: https://yumove.co.uk/cdn/shop/articles/shutterstock_385235995.jpg?v=1626963307&width=2560
-### Login Page
+#### Login Page
 ![Login Page](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/b1a13e35-0b4c-499f-bbfa-dfa46d9a6d93)
 ![PP](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/364ef66b-f5e7-4c80-a703-f28f61395e4a)
 Image Reference: https://yumove.co.uk/cdn/shop/articles/shutterstock_385235995.jpg?v=1626963307&width=2560
-### Manager View
+#### Manager View
 ![Manager View](https://ucarecdn.com/7445b55a-df4b-4aa5-a100-efe0bbd1ea22/-/preview/1000x552/)
 ![](https://ucarecdn.com/4a82ac44-54a2-46d2-bba8-03d8b47eac03/-/preview/1000x552/)
 ![](https://ucarecdn.com/ac94cf12-7041-48b4-a1b6-1e5947998cd9/-/preview/1000x551/)
-### User View
+#### User View
 ![User View](https://ucarecdn.com/b265ffb8-b686-49e6-a84b-bb996c0306aa/UserView.png)
-### My Profile Page
+
+### Sprint 2
+#### My Profile Page
 <img width="1008" alt="Open My Profile Page jpeg" src="https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/89ba73d5-92c7-4133-910f-cdc0573f45ea">
 <img width="1008" alt="Open My Profile Page 2 jpeg" src="https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/d6440a07-dbfe-4a47-b9ec-f5e9d48407bf">
 Image Reference: https://en.wikipedia.org/wiki/File:Manchester_Street_Plan_2011.jpg
