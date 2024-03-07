@@ -4,7 +4,7 @@
 - [Database Design](db_design.md)
 - [Front-End Design](front_end_design.md)
 
-### Sprint 1 (12 February - 26 Feb)
+### Sprint 1 (12 February - 26 February)
 - [Pre-Sprint Meeting](First_Meeting.md)
 - [Planning Meeting](Sprint_1_Planning.md)
 - [Stand-Up 1](Sprint_1_StandUp_1.md)
@@ -16,3 +16,9 @@
 - [Stand-Up 1](Sprint_2_StandUp_1.md)
 - [Stand-Up 2](Sprint_2_StandUp_2.md)
 - [Review Meeting](Sprint_2_Review.md)
+
+### Sprint 2 (26 February - 11 March)
+- [Planning Meeting](Sprint_3_Planning.md)
+- [Stand-Up 1](Sprint_3_StandUp_1.md)
+- [Stand-Up 2](Sprint_3_StandUp_2.md)
+- [Review Meeting](Sprint_3_Review.md)
