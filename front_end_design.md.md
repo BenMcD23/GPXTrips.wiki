@@ -53,7 +53,7 @@ Image Reference: https://yumove.co.uk/cdn/shop/articles/shutterstock_385235995.j
 
 ## Sprint 2
 ### User-View-V2
-![User View_V2](https://ucarecdn.com/19721872-594d-4f4a-b23e-93bcde5b783d/-/preview/1000x608/)
+![User View (Re-design)](https://ucarecdn.com/19721872-594d-4f4a-b23e-93bcde5b783d/-/preview/1000x608/)
 Image Reference: https://gisgeography.com/new-york-city-map/
 
 ### My-Profile-Page
