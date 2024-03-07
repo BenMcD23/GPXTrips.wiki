@@ -17,7 +17,7 @@
 - [Stand-Up 2](Sprint_2_StandUp_2.md)
 - [Review Meeting](Sprint_2_Review.md)
 
-### Sprint 2 (26 February - 11 March)
+### Sprint 3 (11 March - 25 March)
 - [Planning Meeting](Sprint_3_Planning.md)
 - [Stand-Up 1](Sprint_3_StandUp_1.md)
 - [Stand-Up 2](Sprint_3_StandUp_2.md)
