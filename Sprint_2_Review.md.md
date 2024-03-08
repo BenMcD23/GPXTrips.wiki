@@ -53,8 +53,7 @@ Actions arising from today's meeting:
 NA 
 
 # 7. Any Other Business (AOB)
-- Re-define what definately needs to be completed by the end of this sprint.
-- Integration of all components (merging) at the next meeting.
+- Merging all branches into front end.
 
 # 8. Date and Time of Next Meeting
 
