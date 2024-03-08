@@ -25,7 +25,7 @@
 5. Date and Time of Next Meeting.
 
 # 2. Review of Minutes of Last Meeting
-- Revies of actions that were dependendent on other components.
+- Reviews of actions that were dependendent on other components.
 
 # 3. Review of Actions from Previous Meetings
 Actions arising from today's meeting:
@@ -55,6 +55,7 @@ NA (End of Sprint - Actions will be risen at Sprint 3 Planning Meeting.)
 
 # 7. Any Other Business (AOB)
 - Merging all branches into front end.
+- During the meeting with the Module Staff (Monday 11/03/2024), we will write record feedback provided by evaluating our progress in Sprint 2. We will be using this feedback to redifine our goals and actions for Sprint 3, in order to make sure that Sprint 3 incorporates new features, whilst also improving weak components that were implemented during Sprint 2.
 
 # 8. Date and Time of Next Meeting
 
