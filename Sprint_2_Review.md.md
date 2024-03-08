@@ -49,8 +49,6 @@ Actions arising from today's meeting:
 # 6. Actions Arising
 
 Actions arising from today's meeting:
-|             | Date         | Action      | Who        | Due          | Status      |
-| ----------- | ------------ | ----------- |----------- | ------------ | ----------- |
 NA (End of Sprint - Actions will be risen at Sprint 3 Planning Meeting.)
 
 # 7. Any Other Business (AOB)
