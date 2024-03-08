@@ -6,7 +6,7 @@
 
 **End Time:** 12:00
 
-**Location:** Eddy Boyle 8.11
+**Location:** Laidlaw Library Room 4
 
 **Present:** Ben, Fidele, Hansel, Jakub, James, Joe
 
