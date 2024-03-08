@@ -33,7 +33,7 @@ Actions arising from today's meeting:
 | 1         |  05/03/2024  | Application code for manager statistics | Ben & Jakub | 08/03/2024 | Brought-Forward
 
 # 4. Discussion of Progress / General Discussion
-- Merging some development branches and starting to integrate components.
+- Problems encountered with the creation of the payment system.
 - Integrating Database changes to Manager View inorder to predict and view forecast.
 
 ## Development Teams
