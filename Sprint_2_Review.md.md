@@ -21,7 +21,7 @@
 1. Discuss overview and completion of Sprint 2.
 2. Review product backlog.
 3. Discuss and resolve any merge issues.
-4. Review of sprint goals
+4. Review of sprint goals to ensure they have all been met.
 5. Date and Time of Next Meeting.
 
 # 2. Review of Minutes of Last Meeting
