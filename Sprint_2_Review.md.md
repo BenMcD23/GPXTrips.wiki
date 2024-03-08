@@ -21,7 +21,8 @@
 1. Discuss overview and completion of Sprint 2.
 2. Review product backlog.
 3. Discuss and resolve any merge issues.
-4. Date and Time of Next Meeting.
+4. Review of sprint goals
+5. Date and Time of Next Meeting.
 
 # 2. Review of Minutes of Last Meeting
 - Revies of actions that were dependendent on other components.
@@ -30,7 +31,7 @@
 Actions arising from today's meeting:
 |             | Date         | Action      | Who        | Due          | Status      |
 | ----------- | ------------ | ----------- |----------- | ------------ | ----------- |
-| 1         |  05/03/2024  | Application code for manager statistics | Ben & Jakub | 08/03/2024 | Brought-Forward
+| 1         |  05/03/2024  | Application code for manager statistics | Ben & Jakub | 08/03/2024 | Completed
 
 # 4. Discussion of Progress / General Discussion
 - Problems encountered with the creation of the payment system.
@@ -50,7 +51,7 @@ Actions arising from today's meeting:
 Actions arising from today's meeting:
 |             | Date         | Action      | Who        | Due          | Status      |
 | ----------- | ------------ | ----------- |----------- | ------------ | ----------- |
-NA 
+NA (End of Sprint - Actions will be risen at Sprint 3 Planning Meeting.)
 
 # 7. Any Other Business (AOB)
 - Merging all branches into front end.
