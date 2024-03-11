@@ -63,7 +63,7 @@ Actions arising from today's meeting:
 | ----------- | ------------ | ----------- |----------- | ------------ | ----------- |
 | 1           |  26/02/2024  | Work on Manager Views to allow the Owner to view/edit information of the application | Fidele & Joe | 08/03/2024 | In Progress
 | 2         |  26/02/2024  | Application code for manager statistics | Ben & Jakub | 08/03/2024 | In Progress
-| 3         |  26/02/2024  | Front-End Integration of the payment system | Hansel & James | 08/03/2024 | In Progress
+| 3         |  26/02/2024  | Back-End Integration of the payment system | Hansel & James | 08/03/2024 | In Progress
 
 # 7. Any Other Business (AOB)
 - Re-define what definately needs to be completed by the end of this sprint.
