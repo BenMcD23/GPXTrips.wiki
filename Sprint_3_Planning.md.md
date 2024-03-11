@@ -24,7 +24,7 @@
 1. Date and Time of Next Meeting
 
 # 2. Review of Minutes of Last Meeting
-
+All documentation for Sprint 2 completed
 
 # 3. Review of Actions from Previous Meetings
 N/A, Sprint 2 Terminated and Sprint 3 Starting.
@@ -33,8 +33,8 @@ N/A, Sprint 2 Terminated and Sprint 3 Starting.
 ## Standup Meetings For Sprint
 | Standup Number | Date | Time |
 | ----------- | ------------ | ---------- |
-| 1           | /03/2024 | TBC |
-| 2           | /03/2024 | TBC |
+| 1           | 14/03/2024 | TBC |
+| 2           | 18/03/2024 | TBC |
 
 ## Development Pairs
 | Development Part | People |
