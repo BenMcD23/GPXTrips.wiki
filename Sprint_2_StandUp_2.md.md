@@ -34,7 +34,7 @@ Actions arising from today's meeting:
 | ----------- | ------------ | ----------- |----------- | ------------ | ----------- |
 | 1           |  26/02/2024  | Work on Manager Views to allow the Owner to view/edit information of the application | Fidele & Joe | 08/03/2024 | Completed
 | 2         |  05/03/2024  | Application code for manager statistics | Ben & Jakub | 08/03/2024 | In Progress
-| 3         |  26/02/2024  | Front-End Integration of the payment system | Hansel & James | 08/03/2024 | Completed
+| 3         |  26/02/2024  | Back-End Integration of the payment system | Hansel & James | 08/03/2024 | Completed
 
 # 4. Discussion of Progress / General Discussion
 Booked Sprint 2 Review Booked (Module Staff) : Monday 11th March 15:00
