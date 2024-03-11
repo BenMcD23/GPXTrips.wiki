@@ -6,7 +6,7 @@
 
 **End Time:** 16:30
 
-**Location:** Laidlaw Library Group Meeting 6
+**Location:** Laidlaw Library Room 6
 
 **Present:** Ben, Fidele, Hansel, Jakub, James, Joe
 
