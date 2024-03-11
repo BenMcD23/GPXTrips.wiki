@@ -65,6 +65,6 @@ N/A
 
 **Date:** 14/03/23
 
-**Start Time:**
+**Start Time:** 10:00
 
-**Location:** 
+**Location:** EBL-8.11
