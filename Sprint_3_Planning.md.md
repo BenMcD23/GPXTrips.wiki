@@ -50,15 +50,16 @@ Database risk of corruption with adding friends and deleting account
 Actions arising from today's meeting:
 |             | Date         | Action      | Who        | Due          | Status      |
 | ----------- | ------------ | ----------- |----------- | ------------ | ----------- |
-| 1           |  11/03/2024  | | | 22/03/2024 | In Progress
-| 2           |  11/03/2024  | | | 22/03/2024 | In Progress
-| 3           |  11/03/2024  | | | 22/03/2024 | In Progress
-| 4           |  11/03/2024  | | | 22/03/2024 | In Progress
-| 5           |  11/03/2024  | | | 22/03/2024 | In Progress 
-| 6           |  11/03/2024  | | | 22/03/2024 | In Progress
+| 1           |  11/03/2024  | Extend database for friends | James | 22/03/2024 | In Progress
+| 2           |  11/03/2024  | Download GPS data | Jakub | 22/03/2024 | In Progress
+| 3           |  11/03/2024  | Future Revenue | Ben | 22/03/2024 | In Progress
+| 4           |  11/03/2024  | Manager view | Fidele | 22/03/2024 | In Progress
+| 5           |  11/03/2024  | Friends view | Joe | 22/03/2024 | In Progress 
+| 6           |  11/03/2024  | Edit account details | Hansel | 22/03/2024 | In Progress
+| 7           |  11/03/2024  | Accessibility | Joe & Fidele | 22/03/2024 | In Progress
 
 # 7. Any Other Business (AOB)
-
+N/A
 
 # 8. Date and Time of Next Meeting
 
