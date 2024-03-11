@@ -36,21 +36,21 @@ N/A, Sprint 2 Terminated and Sprint 3 Starting.
 | 1           | 14/03/2024 | TBC |
 | 2           | 18/03/2024 | TBC |
 
-## Development Pairs
+## Development Groups
 | Development Part | People |
 | ----------- | ------------ |
 | Application | Ben, Jakub, James and Hansel|
 | UI design | Joe and Fidele |
 
 # 5. Risks and Issues
-
+Database risk of corruption with adding friends and deleting account
 
 # 6. Actions Arising
 
 Actions arising from today's meeting:
 |             | Date         | Action      | Who        | Due          | Status      |
 | ----------- | ------------ | ----------- |----------- | ------------ | ----------- |
-
+| 
 
 # 7. Any Other Business (AOB)
 
