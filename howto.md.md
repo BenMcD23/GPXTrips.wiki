@@ -11,14 +11,15 @@ This Wiki Page is designed to explain to Product Owners how to set-up and run th
 
 ## Setting Up Your Website
 1. Head to our Docker Container (available from: ) and download the container to your local machine.
-2. Once you have downloaded the container, extract the files and follow the instructions in the README file. Once you have followed all the steps and installed the **requirements.txt**.
-3. (Optional) Choose a Domain Name and Hosting Provider - for example **PythonAnywhere** is a free platform offering both services. Once you have created an account you can head to their website and follow the instruction to deploy the website (likely to your-username@pythonanywhere.com)
+2. Once you have downloaded the container, extract the files and follow the instructions in the README file. Once you have followed all the steps and installed the **requirements.txt**, you may proceed to either 3) or 4).
+3. (Optional) Choose a Domain Name and Hosting Provider - for example **PythonAnywhere** is a free platform offering both services. Once you have created an account you can head to their website and follow the instruction to deploy the website (likely to the your-username@pythonanywhere.com address.)
 4. From a Bash Terminal, navigate to the sub-directory that contains the **__init__.py** file and type `export FLASK_DEBUG=1` AND `flask run`.
 5. Using your favorite browser navigate to **http:\\localhost:5000**.
 (Insert Login Page Screeshot)
 6. Once presented with the **Login Page**, insert the following information to access the website (as a Manager): Username: , Password:
 
 ## User Managemment
+
 
 ## User Operation
 
