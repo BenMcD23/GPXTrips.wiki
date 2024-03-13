@@ -64,6 +64,7 @@ We will be using an Extreme Programming (XP) approach (more specifically Pair Pr
 
 - **Email:** ed20jwt@leeds.ac.uk
 - **GitHub:** [JoeTaylor12](https://github.com/JoeTaylor12)
+- Also Pushed/Committed from 'Joseph Taylor' in sprint 1/2
 
 
 ## Hansel D'Cruz
