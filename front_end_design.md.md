@@ -16,11 +16,18 @@
    
 
 - [Conclusion](#Conclusion)
+- [References](#References)
 
 # Introduction
 This document outlines the wireframe design process undertaken by the front-end team (Joe and Fidele) during the first sprint to develop the front-end of our project. We individually created candidate wireframes and merged them together to select the most suitable design for development based on an accessibility, responsive design and feature basis.
 
 # Design Process
+In an effort to enhance user experience and functionality, our team is continuosly creating and refining prototypes and userframes to define the user interface for our website. Firstly, we conduct comprehensive user research and analysis to understand the preferences, behaviors, and needs of our target audience (these vary fromm cyclists, to explorers etc.). This insight guides our initial design concepts. Subsequently, we employ iterative design processes, incorporating feedback from other team members. This iterative approach allows us to fine-tune our designs, ensuring they align with user expectations and requirements. Additionally, we prioritise usability, accessibility, and visual appeal in our selection process, aiming to create an intuitive and engaging interface that enhances the overall user experience. 
+
+[DRAW AND ADD UI SKETCHES.(SEE UI COMP2811 Lecture Slides)]
+
+All our wireframes are conform WCAG Standards (available from https://www.w3.org/WAI/WCAG22/quickref/?versions=2.1) and will be implemented accordingly. Adhering to WCAG standards is crucial as it ensures web content is accessible to all users, including those with disabilities. It promotes inclusivity, enhances user experience. By following these standards, websites become more usable, reaching a wider audience and improving overall user satisfaction. (https://www.editorandpublisher.com/stories/full-digital-accessibility-may-come-down-to-one-line-of-code,245399)
+
 1. **Brainstorming and Ideation**: We began by brainstorming ideas and sketching rough wireframes individually. Both Joe and Fidele created a wireframe design for each page, allowing both of them to contribute their own ideas for the website's layout and features. 
  
 2. **Wireframe Creation**: Based on a list of required features, we used wireframing tools such as MS Word, Figma and Freeform to create detailed, digital wireframes.
@@ -67,3 +74,7 @@ Image Reference: https://en.wikipedia.org/wiki/File:Manchester_Street_Plan_2011.
 
 # Conclusion
 Through collaboration and iterative user interface prototyping, we successfully developed a comprehensive set of wireframe models for our website. This process enabled us to combine the best ideas from each team member and select a design that meets the project requirements effectively. Moving forward, we will use these wireframes as a blueprint for the website's development.
+
+
+
+# References
