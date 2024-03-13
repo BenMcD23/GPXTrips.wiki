@@ -1,5 +1,7 @@
 # Documentation
 
+- [Website Operation Guide](howto.md)
+
 ## Planning & Design
 - [Technical Design Document](Technical_Design_Document.md)
 - [Test Plan](test_plan.md)
