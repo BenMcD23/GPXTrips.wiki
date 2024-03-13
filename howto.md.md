@@ -1,7 +1,7 @@
 # Website Operation Guide
 
 ## Introduction
-This Wiki Page is designed to explain Product Owners how to set-up and run their website.
+This Wiki Page is designed to explain to Product Owners how to set-up and run their website.
 
 ## Table of Contents
 1. [Set Up Personal Website](#set-up-personal-website)
