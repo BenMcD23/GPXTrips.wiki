@@ -33,7 +33,7 @@ N/A, Sprint 2 Terminated and Sprint 3 Starting.
 ## Standup Meetings For Sprint
 | Standup Number | Date | Time |
 | ----------- | ------------ | ---------- |
-| 1           | 14/03/2024 | TBC |
+| 1           | 14/03/2024 | 10:00 |
 | 2           | 18/03/2024 | TBC |
 
 ## Development Groups
