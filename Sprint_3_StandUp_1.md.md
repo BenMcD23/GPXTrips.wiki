@@ -6,7 +6,7 @@
 
 **End Time:** 11:00
 
-**Location:** EDB-1.11
+**Location:** EBL-1.11
 
 **Present:** Ben, Fidele, Hansel, Jakub, James, Joe
 
