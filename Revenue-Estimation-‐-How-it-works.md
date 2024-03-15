@@ -115,3 +115,6 @@ for i in range(1, 53):
     latestRevValue = latestRevValue * CWGR
     revData_future.append(latestRevValue)
 ```
+
+# Note
+The customer growth calculation works basically the same as the revenue growth calculation.
