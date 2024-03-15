@@ -1,7 +1,7 @@
 # Documentation
 
 - [Website Operation Guide](howto.md)
-- [Revenue Estimation - How it works](revenueEstimation.md)
+- [Revenue Estimation - How it works](Revenue Estimation - How it works)
 ## Planning & Design
 - [Technical Design Document](Technical_Design_Document.md)
 - [Test Plan](test_plan.md)
