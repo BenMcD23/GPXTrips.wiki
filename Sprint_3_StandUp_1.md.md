@@ -24,7 +24,8 @@
 4. Date and Time of Next Meeting.
 
 # 2. Review of Minutes of Last Meeting
-- Friends done
+- Database extended with friends
+- File download completed
 
 # 3. Review of Actions from Previous Meetings
 Actions arising from today's meeting:
@@ -42,7 +43,7 @@ Actions arising from today's meeting:
 ## Standup Meetings For Sprint
 | Standup Number | Date | Time |
 | ----------- | ------------ | ---------- |
-| 2           | 18/03/2024 | 15:00 |
+| 2           | 18/03/2024 | 16:00 |
 
 ## Development Pairs
 | Development Part | People |
