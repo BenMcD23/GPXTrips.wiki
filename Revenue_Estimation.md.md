@@ -2,6 +2,7 @@
 (BASED OFF [THIS](https://www.investopedia.com/terms/c/cagr.asp#:~:text=To%20calculate%20the%20CAGR%20of,one%20from%20the%20subsequent%20result.)) 
 ## $$CWGR = (\frac{FW}{SW})^{\frac{1}{n}}$$
 
+* CWGR = Compound Weekly Growth Rate
 * FW = Final Week Revenue
 * SW = Starting Week Revenue
 * n = ((Final Week Number - Starting Week Number) + 1) - (Plus one as we want to count each week as a full week, e.g. week 5 - week 2 is a difference of 4 in the array, but 5-2 = 3, so plus one)
