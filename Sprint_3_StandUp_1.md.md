@@ -33,7 +33,7 @@ Actions arising from today's meeting:
 | ----------- | ------------ | ----------- |----------- | ------------ | ----------- |
 | 1           |  11/03/2024  | Friends backend | James | 22/03/2024 | In Progress
 | 2           |  11/03/2024  | Download GPS data | Jakub | 22/03/2024 | Completed
-| 3           |  11/03/2024  | Future Revenue | Ben | 22/03/2024 | In Progress
+| 3           |  11/03/2024  | Manager backend | Ben | 22/03/2024 | In Progress
 | 4           |  11/03/2024  | Manager view | Fidele | 22/03/2024 | In Progress
 | 5           |  11/03/2024  | Friends view | Joe | 22/03/2024 | In Progress
 | 6           |  11/03/2024  | Edit account details | Hansel | 22/03/2024 | In Progress
