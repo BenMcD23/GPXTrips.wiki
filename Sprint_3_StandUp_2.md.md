@@ -58,6 +58,9 @@ Actions arising from today's meeting:
 Actions arising from today's meeting:
 |             | Date         | Action      | Who        | Due          | Status      |
 | ----------- | ------------ | ----------- |----------- | ------------ | ----------- |
+| 1           |  18/03/2024  | Talisman clean up | Ben | 22/03/2024 | In Progress
+| 2           |  18/03/2024  | Accessibility | Joe & Fidele | 22/03/2024 | In Progress
+| 3           |  18/03/2024  | Optimisation and modularization | Everyone | 22/03/2024 | In Progress
 
 
 # 7. Any Other Business (AOB)
