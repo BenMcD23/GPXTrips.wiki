@@ -71,4 +71,4 @@ Actions arising from today's meeting:
 
 **Start Time:** 12:00
 
-**Location:** Laidlaw Library Group Room 3
+**Location:** Laidlaw Library Room 3
