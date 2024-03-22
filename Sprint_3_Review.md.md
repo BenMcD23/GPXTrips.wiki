@@ -23,15 +23,18 @@
 3. Review of sprint goals to ensure they have all been met.
 
 # 2. Review of Minutes of Last Meeting
-- Reviews of actions that were dependendent on other components.
+- Reviews of the final product.
 
 # 3. Review of Actions from Previous Meetings
 Actions arising from today's meeting:
 |             | Date         | Action      | Who        | Due          | Status      |
 | ----------- | ------------ | ----------- |----------- | ------------ | ----------- |
+| 1           |  18/03/2024  | Talisman clean up | Ben | 22/03/2024 | Completed
+| 2           |  18/03/2024  | Accessibility | Joe & Fidele | 22/03/2024 | Completed
+| 3           |  18/03/2024  | Optimisation and modularization | Everyone | 22/03/2024 | Completed
 
 # 4. Discussion of Progress / General Discussion
-
+N/A
 
 ## Development Teams
 | Development Part | People |
@@ -40,9 +43,9 @@ Actions arising from today's meeting:
 | UI | Joe and Fidele |
 
 # 5. Risks and Issues
+N/A
 
 # 6. Actions Arising
-
 Actions arising from today's meeting:
 NA (End of Last Sprint)
 
@@ -51,8 +54,8 @@ NA (End of Last Sprint)
 
 # 8. Date and Time of Next Meeting
 
-**Date: 22/03/2024**
+**Date: N/A**
 
-**Start Time: 12:00**
+**Start Time: N/A**
 
-**Location: Laidlaw Library Room 3**
+**Location: N/A**
