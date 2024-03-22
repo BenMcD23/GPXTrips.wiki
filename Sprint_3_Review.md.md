@@ -20,10 +20,10 @@
 
 1. Discuss overview and completion of Sprint 3.
 2. Discuss and resolve any merge issues.
-3. Review of sprint goals to ensure they have all been met.
+3. Review of sprint and project goals to ensure they have all been met.
 
 # 2. Review of Minutes of Last Meeting
-- Reviews of the final product.
+- Review of the final prototype.
 
 # 3. Review of Actions from Previous Meetings
 Actions arising from today's meeting:
