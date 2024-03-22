@@ -47,10 +47,10 @@ N/A
 
 # 6. Actions Arising
 Actions arising from today's meeting:
-NA (End of Last Sprint)
+Finish the WIKI
 
 # 7. Any Other Business (AOB)
-- Merging all branches into front end.
+N/A
 
 # 8. Date and Time of Next Meeting
 
