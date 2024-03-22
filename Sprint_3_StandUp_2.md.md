@@ -24,7 +24,9 @@
 4. Date and Time of Next Meeting.
 
 # 2. Review of Minutes of Last Meeting
-- 
+- Friends feature completed
+- Manager rehauled
+- Tests rewritten and working
 
 # 3. Review of Actions from Previous Meetings
 Actions arising from today's meeting:
