@@ -69,6 +69,6 @@ Actions arising from today's meeting:
 
 **Date:** 22/03/2024
 
-**Start Time:** 
+**Start Time:** 12:00
 
-**Location:** 
+**Location:** Laidlaw Library Group Room 3
