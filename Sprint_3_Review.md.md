@@ -8,9 +8,9 @@
 
 **Location:** Laidlaw Library Room 3
 
-**Present:** Ben, Fidele, Hansel, Jakub, James, Joe
+**Present:** Ben, Fidele, Jakub, James, Joe
 
-**Absent with apologies:** N/A
+**Absent with apologies:** Hansel
 
 **Absent without Apologies:** N/A
 
