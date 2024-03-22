@@ -23,7 +23,9 @@
 3. Review of sprint and project goals to ensure they have all been met.
 
 # 2. Review of Minutes of Last Meeting
-- Review of the final prototype.
+- Cleaned up code.
+- Bug fixes.
+- Tweaks to improve accessibility and functionality
 
 # 3. Review of Actions from Previous Meetings
 Actions arising from today's meeting:
