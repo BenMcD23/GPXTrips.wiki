@@ -26,6 +26,7 @@
 # 2. Review of Minutes of Last Meeting
 - Database extended with friends
 - File download completed
+- Everything else in progress
 
 # 3. Review of Actions from Previous Meetings
 Actions arising from today's meeting:
