@@ -25,16 +25,18 @@ Not all of the solutions requirements can be auto tested, such as the responsive
 * Database validation - No invalid data should be entered into the database, all validation is done before data is entered into the database.
 * Payment form - Used a reliable API for it which is already tested.
 
-# 4. Testing Types
-* Unit tests - We are going to write unit tests wherever we can.
-* Regression testing - After each pull request to the main branch, all the unit tests are going to be automatically ran again to ensure new code doesn’t break old code.
-* (API TESTING)
+# 4. Types of Testing conducted
+* Unit tests - Check each function/module to see if they work properly.
+* Regression testing - After each pull request to the main branch, all the unit tests are going to be automatically ran again to ensure new code does not interrupt the old functionality.
+* Accessibility testing - Make sure the website can run and is usable on mobile devices and different browsers, for users without and with disabilities (e.g. visual impairment). 
+* Black box testing - For the Stripe API
+* Acceptance Testing - Ensures the end-user can achieve the goals set in the backlog, determining if the software is acceptable for delivery or not.
 
 # 5. Risks and Issues
 | Risk/Issue | Mitigation |
 | ---------- | ---------- |
-| We're not sure how PyTest works with flask | We will assign a team member to research how the testing works and get them to inform and train the other team members on how to use the testing framework|
-| Not everything can be unit tested | At each meeting where code has been merged, we will manually test the parts of the application which need to be |
+| We are unsure how PyTest works with flask | We will assign a team member to research how the testing works and get them to inform and train the other team members on how to use the testing framework|
+| Not everything can be unit tested | At each meeting where code has been merged, we will manually test the parts of the application which were updated |
 | (SOMETHING ABOUT TDD?) | |
 
 # 6. Test Logistics
@@ -45,7 +47,7 @@ Not all of the solutions requirements can be auto tested, such as the responsive
 Reminder of development pairs:
 | Development Part | People |
 | -- | -- |
-| Application | Ben and Jakub |
+| Application | Ben and Jakub (James and Hansel after Sprint 1) |
 | UI design | Joe and Fidele |
 | Database | James and Hansel |
 
