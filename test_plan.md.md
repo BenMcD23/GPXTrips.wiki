@@ -1,39 +1,43 @@
-# 1. Test Strategy
-Our main strategy to testing is to use Test Driven Development (TDD). Wherever we can we are going to write tests first, and then see if our solution passes those tests.
+# 1. Objectives of testing
+The primary objective of testing application systems is to: assure that the system meets the full requirements, including non-functional requirements, and fit metrics for each quality requirement, and satisfies the use case scenarios, and maintain the quality of the product.  At the end of the project development cycle, the user should find that the project has met or exceeded all of their expectations as detailed in the requirements.  
+Any changes, additions, or deletions to the requirements document, Functional Specification, or Design Specification will be documented and tested at the highest level of quality allowed within the remaining time of the project and within the ability of the test team.
 
-Each a pull request is made to main, the code is going to be automatically regression tested, to make sure that new code hasn’t broken old code.
+The secondary objective of testing application systems will be to: identify and expose all issues and associated risks, communicate all known issues to the team, and ensure that all issues are addressed in an appropriate matter before release.  As an objective, this requires careful and methodical testing of the application to first ensure all areas of the system are scrutinized and, consequently, all issues (bugs) found are dealt with appropriately.
+
+# 2. Test Strategy
+Our main strategy to testing is to use Test Driven Development (TDD). Wherever we can we are going to write tests first, and then see if our solution passes those tests. This validates the correctness of our code. Additionally this encourages incremental development.
+
+With each pull request being made to main this integrates the Continuous Integration. The code is going to be automatically tested through regression, to make sure that newly added code has not broken the existing functionality.
 
 Not all of the solutions requirements can be auto tested, such as the responsiveness of the website. Here we will test manually.
 
-# 2. Scope of testing
+# 3. Scope of testing
 ## In Scope
-* Login system validation - Testing only valid login information can be entered into the system. Testing that a user can login.
-* GPX file upload validation - Testing that only valid GPX files can be uploaded, if they aren’t in the correct format, they can’t be uploaded.
+* Login system validation - Testing only valid information can be entered into the system. Testing that a user can register and login successfully.
+* GPX file upload validation - Testing that only GPX files can be uploaded, if they aren’t in the correct format, they can’t be uploaded. Check the structure of the file to make sure it is valid.
 * GPX track mapping - This needs to be tested manually, seeing if the track is added to the map.
-* Friend adding system - Test that users can add other users as friends via email address.
-* UI responsiveness - This will be tested manually using Google Chromes dev tools to resize the screen.
+* UI responsiveness - This will be tested manually using Google Chromes dev tools to resize the screen for different devices.
 * UI accessibility - Tested manually using the Google Chrome extension WAVE tool (https://chromewebstore.google.com/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh).
-* (ADD API TESTING POSSIBLY) (STRIPE)
-* (OWNER TESTING)
+* Manager view - Testing if correct data is displayed (e.g. revenue estimates)
+* Friends System - Testing is a user can send a friend request to another user, and if the user that the request was sent to can accept or reject the request.
 
 ## Out of Scope
 * Database validation - No invalid data should be entered into the database, all validation is done before data is entered into the database.
-* (MAYBE SECURITY?)
+* Payment form - Used a reliable API for it which is already tested.
 
-# 3. Testing Types
-* Unit tests - We are going to write unit tests wherever we can. 
+# 4. Testing Types
+* Unit tests - We are going to write unit tests wherever we can.
 * Regression testing - After each pull request to the main branch, all the unit tests are going to be automatically ran again to ensure new code doesn’t break old code.
 * (API TESTING)
-* (Performance testing?????)
 
-# 4. Risks and Issues
+# 5. Risks and Issues
 | Risk/Issue | Mitigation |
 | ---------- | ---------- |
 | We're not sure how PyTest works with flask | We will assign a team member to research how the testing works and get them to inform and train the other team members on how to use the testing framework|
 | Not everything can be unit tested | At each meeting where code has been merged, we will manually test the parts of the application which need to be |
 | (SOMETHING ABOUT TDD?) | |
 
-# 5. Test Logistics
+# 6. Test Logistics
 ## Who will test?
 * Most tests will be ran automatically at each pull request.
 * Tests which need to be done manually will be done by the respective development part team member (e.g. UI testing done by Joe and Fidele).
