@@ -56,7 +56,7 @@ Reminder of development pairs:
 * The unit tests ran automatically whenever changes are made to the main branch.
 * The manual tests will be done at our meetings, where large amounts of code are merged onto main. Any issues from merged code can then be debugged with all members of the team.
 
-# Test Criteria
+# 7. Test Criteria
 ## Suspension Criteria
 * We decided as a team if any of the unit tests fail, we should refrain from merging code until the problem has been fixed.
 * This is due to the tight standards of the project, each and every part is integral to the full solution, so they must all work.
@@ -67,7 +67,7 @@ Reminder of development pairs:
 * Pass rate must be 100% unless a clear reason is given.
 * Most of the UI must be responsive and accessible.
 
-# Resource Plan
+# 8. Resource Plan
 ## Team members:
 |   | Member | Tasks | Who? |
 | - | ------ | ----- | ---- |
