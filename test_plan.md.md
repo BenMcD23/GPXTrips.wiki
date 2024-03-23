@@ -36,19 +36,19 @@ Not all of the solutions requirements can be auto tested, such as the responsive
 | Risk/Issue | Mitigation |
 | ---------- | ---------- |
 | PyTest compatibility with flask | We will assign a team member to research how the testing works and get them to inform and train the other team members on how to use the testing framework |
-| Not everything can be unit tested | At each meeting where code has been merged, we will manually test the parts of the application which were updated |
+| Unit tested cannot be used for everything | At each meeting where code has been merged, we will manually test the parts of the application which were updated |
 | Schedule | A slip in the schedule in one of the sprints could result in subsequent slip in testing, therefore undone issues will be carried over to the next sprint |
 | Github Actions | Assign a team member to research how to set up Github Actions in our project and whether it is compatible with Flask and PyTest |
 
 # 6. Test Logistics
 ## Who will test?
-* Most tests will be ran automatically at each pull request.
+* Tests ran automatically at each pull request to main.
 * Tests which need to be done manually will be done by the respective development part team member (e.g. UI testing done by Joe and Fidele).
 
 Reminder of development pairs:
 | Development Part | People |
 | -- | -- |
-| Application | Ben and Jakub (James and Hansel after Sprint 1) |
+| Application | Ben and Jakub (Additionally James and Hansel after Sprint 1) |
 | UI design | Joe and Fidele |
 | Database | James and Hansel |
 
@@ -58,9 +58,9 @@ Reminder of development pairs:
 
 # 7. Test Criteria
 ## Suspension Criteria
-* We decided as a team if any of the unit tests fail, we should refrain from merging code until the problem has been fixed.
-* This is due to the tight standards of the project, each and every part is integral to the full solution, so they must all work.
-* Although, we did decide that if for any reason some of the UI is not responsive, we can still continue development while the UI team fix those issues.
+* We decided as a team if any of the unit tests fail, we should refrain from merging code that involves the unit being tested until the problem has been fixed.
+* This is due to the tight standards of the project, each and every part is integral to the full solution, so if one unit does not work we can still carry on working on the other ones.
+* Although, we did decide that if for any reason some of the UI is not responsive, we can still continue development ignoring the issue, while the UI team fixes it.
 
 ## Exit Criteria
 * Run rate must be 100% unless a clear reason is given.
@@ -78,5 +78,6 @@ Reminder of development pairs:
 ## System:
 |   | Resource | Used for? |
 | - | ------ | ----- |
-| 1 | GitHub Actions | Auto runs unit tests at each pull request to main. Regression testing, ensuring new code doesn’t break old, working code. |
+| 1 | GitHub Actions (Uses Ubuntu) | Auto runs unit tests at each pull request to main. Regression testing, ensuring new code does not break the old, working code. |
 | 2 | Personal Computers | Manual testing, such as UI responsiveness. |
+| 3 | University Computers | Making sure the project works on University machines |
