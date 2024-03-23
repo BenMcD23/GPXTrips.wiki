@@ -26,8 +26,8 @@ Not all of the solutions requirements can be auto tested, such as the responsive
 * Payment form - Used a reliable API for it which is already tested.
 
 # 4. Types of Testing conducted
-* Unit tests - Check each function/module to see if they work properly.
-* Regression testing - After each pull request to the main branch, all the unit tests are going to be automatically ran again to ensure new code does not interrupt the old functionality.
+* Unit tests - Check each function/module to see if they work properly. Done with PyTest
+* Regression testing - After each pull request to the main branch, all the unit tests are going to be automatically ran again to ensure new code does not interrupt the old functionality. Done via Github Actions.
 * Accessibility testing - Make sure the website can run and is usable on mobile devices and different browsers, for users without and with disabilities (e.g. visual impairment). 
 * Black box testing - For the Stripe API
 * Acceptance Testing - Ensures the end-user can achieve the goals set in the backlog, determining if the software is acceptable for delivery or not.
@@ -35,9 +35,10 @@ Not all of the solutions requirements can be auto tested, such as the responsive
 # 5. Risks and Issues
 | Risk/Issue | Mitigation |
 | ---------- | ---------- |
-| We are unsure how PyTest works with flask | We will assign a team member to research how the testing works and get them to inform and train the other team members on how to use the testing framework|
+| PyTest compatibility with flask | We will assign a team member to research how the testing works and get them to inform and train the other team members on how to use the testing framework |
 | Not everything can be unit tested | At each meeting where code has been merged, we will manually test the parts of the application which were updated |
-| (SOMETHING ABOUT TDD?) | |
+| Schedule | A slip in the schedule in one of the sprints could result in subsequent slip in testing, therefore undone issues will be carried over to the next sprint |
+| Github Actions | Assign a team member to research how to set up Github Actions in our project and whether it is compatible with Flask and PyTest |
 
 # 6. Test Logistics
 ## Who will test?
@@ -52,7 +53,7 @@ Reminder of development pairs:
 | Database | James and Hansel |
 
 ## When will we test
-* The unit tests are ran at each pull request.
+* The unit tests ran automatically whenever changes are made to the main branch.
 * The manual tests will be done at our meetings, where large amounts of code are merged onto main. Any issues from merged code can then be debugged with all members of the team.
 
 # Test Criteria
@@ -77,5 +78,5 @@ Reminder of development pairs:
 ## System:
 |   | Resource | Used for? |
 | - | ------ | ----- |
-| 1 | GitHub Test | Auto runs unit tests at each pull request to main. Regression testing, ensuring new code doesn’t break old, working code. |
+| 1 | GitHub Actions | Auto runs unit tests at each pull request to main. Regression testing, ensuring new code doesn’t break old, working code. |
 | 2 | Personal Computers | Manual testing, such as UI responsiveness. |
