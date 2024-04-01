@@ -3,7 +3,7 @@ As per the project backlog, we have designed and implemented a user interface th
 
 To do this testing, we will be using the developer tools supplied by Google Chrome (accessible by clicking f12 on windows). Using this, we will test each page of the website on a full-sized desktop, and on a arbitrary mobile device, ensuring proper function of the responsiveness of the website on both. Testing in this fashion will give a wide range of coverage as to how the website behaves on 2 very different screen sizes, which will (hopefully) validate our responsive design.
 
-Note: we will be doing more tests than this, but for the sake of conciseness, we will not post all the tests (but we will make sure to picture any that don't behave as expected).
+**Note**: we will be doing more tests than this, but for the sake of conciseness of our wiki, we will not post all the tests (but we will make sure to picture any that don't behave as expected).
 
 ## Table of Contents
 - [Registration Page](#Registration-Page)
