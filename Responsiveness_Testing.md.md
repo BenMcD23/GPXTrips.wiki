@@ -53,5 +53,6 @@ Finally, below please find the images for the testing of the "my profile" page o
 ### Samsung Galaxy S8+
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/bdf659f9-4e81-455d-9cb2-87c32ccdea04)
 
-
+# Conclusion
+After the exhaustive testing showcased above, we are happy as a team that the responsiveness backlog item has been implemented successfully, and hence we are happy to mark that issue as completed.
 
