@@ -40,6 +40,7 @@ Next, we move onto testing the unsubscribed user page (which is the page a user 
 ## Manager Page
 
 ## Friends Page
+Below, please find images for the testing of the friends page on both a full-sized desktop screen and a Samsung Galaxy Fold. As shown in the images, the page responded effectively with the decrease in size, with the card shrinking to match the screen size, and the font doing the same. The navbar within the card and the one at the top of the page also shrunk down as expected, with them turning into a button, which toggles a drop down menu as seen in the second picture. Upon further testing of screens of different dimensions, this page showed no responsiveness issues, and hence again, we are satisfied that it meets the backlog responsiveness requirement.
 ### Full Sized Desktop
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/25763db1-3d7a-4fa5-88d5-639f0150d6f9)
 ### Samsung Galaxy Fold
