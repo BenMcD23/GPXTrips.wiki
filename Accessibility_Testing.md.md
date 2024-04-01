@@ -1,7 +1,7 @@
 # Accessibility Testing
-Another part of the product backlog was to make all our pages accessible. Aware of this (and it's high priority), we made sure that every new UI page that we designed was created taking into account this feature (by using aria-labels, alt-text etc.). Upon completion of all pages, to ensure we had satisfied the products accessibility requirement (and international accessibility legal standards), we undertook exhaustive testing on our UI, using the Wave extension for google chrome. 
+As a high-priority part of the backlog, and a legal requirement for all webpages (WCAG - https://www.w3.org/TR/WCAG22/) we made sure to implement accessibility features while we were developing such as adding form labels, aria tags, field sets, etc. in order to make our product equally accessible to all users, regardless of any disabilities they may have, and any additional software they may be using such as screen readers to access our website. 
 
-For each different Page of the website, we will show it with the Wave overlay active -> which flags anything about the website that may make it inaccessible to some users.
+Now, after all pages have been implemented, we move onto the accessibility testing of our website in order to validate the proper implementation of our accessibility features during user interface design. To do this, we will be using the Wave google chrome extension (https://wave.webaim.org/extension/), to allow us to see any issues surrounding the accessibility of the website. For each different Page of the website, we will show it with the Wave overlay active -> which will show any accessibility issues with the page in question.
 
 ## Table of Contents
 - [Registration Page](#Registration-Page)
@@ -13,6 +13,7 @@ For each different Page of the website, we will show it with the Wave overlay ac
 - [My Profile Page](#My-Profile-Page)
 
 ## Registration Page
+First, we test the accessibility of the registration page. Below, find the image of the Wave evaluation of said page. As we can see, all form inputs have been labelled correctly, the inputs are contained within field sets, there are aria-labels for all important information on the page. In addition, headings have been implemented correctly. All of this resulting in 0 accessibility errors. However, we do see some warnings(alerts) regarding the nature of the labels (Wave wanting them to be represented as headings) -> however, we think this change is inappropriate given the location of the labels. So, putting these misinterpreted "errors" aside, we can conclude that this page is accessible, hence meeting the requirement of the backlog.
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/d75195ce-95fb-4eb8-adc0-14229eb65cb1)
 
 ## Login Page
