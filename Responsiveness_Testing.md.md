@@ -22,7 +22,7 @@ Below are the images for the testing of the registration page on a full-sized de
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/8cf717e8-77f5-4906-939c-af977f0c4289)
 
 ## Login Page
-Next, 
+Next, we move onto testing the login page for responsiveness. Below are the images for corresponding to said tests on a full-sized desktop screen, and on a Google Pixel 7 mobile. Again, as seen in the images, the login page responds very well to the reduction in screen dimensions, with the font size changing appropriately, and the cards reducing in size, and consequently stacking to maintain readability. Upon further testing of screens of different dimensions, this page showed no responsiveness issues, and hence again, we are satisfied that it meets the backlog responsiveness requirement.
 ### Full Sized Desktop
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/1f1b8734-15c1-4d41-8fff-47a37d02b15e)
 ### Pixel 7
