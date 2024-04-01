@@ -37,7 +37,7 @@ The final page we do accessibility testing on is that of the "my profile page". 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/40dd0dd4-a8d0-468a-bdfe-b4b3e6d592a3)
 
 # Conclusion
-
+After this extensive accessibility testing on all interfaces of our webpage, we conclude that our product is accessible to all possible users, regardless of any disabilities they have and any technology they may be using to view it such as screen readers, and so we can close the accessibility backlog issue.
 
 
 
