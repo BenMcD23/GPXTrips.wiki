@@ -46,8 +46,8 @@ Below, please find images for the testing of the friends page on both a full-siz
 ### Samsung Galaxy Fold
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/cb5eb275-c929-409f-844c-8f654f419084)
 
-
 ## My Profile Page
+Finally, below please find the images for the testing of the "my profile" page on both a full sized desktop and a Samsung Galaxy S8+. As per the test on the friends page, the page responded as expected to the changes of the pages dimensions, with the font size decreasing, and the car shrinking to fit the screen. A similar expected behaviour was noted with the navbar turning into a button (as expected). Upon further testing of screens of different dimensions, this page showed no responsiveness issues, and hence again, we are satisfied that it meets the backlog responsiveness requirement.
 ### Full Sized Desktop
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/e6c95764-8f6c-4c6a-8659-5925c69dafd6)
 ### Samsung Galaxy S8+
