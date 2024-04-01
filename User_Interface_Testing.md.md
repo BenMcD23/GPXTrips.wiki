@@ -12,6 +12,31 @@ We will add 2 images for each page onto this wiki for each separate page that we
 ## Login Page
 ### Full Sized Desktop
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/1f1b8734-15c1-4d41-8fff-47a37d02b15e)
-### iPhone SE
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/7c95658e-b8bd-4384-86d5-300e672df7bc)
+### Pixel 7
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/92f27b88-237f-4e9a-ac42-c3690c8841e1)
+
+## Unsubscribed User Page
+### Full Sized Desktop
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/c317c444-2868-461f-ba39-15dc027ed397)
+### iPhone 14 Pro Max
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/7e038bba-3951-4890-9453-a1652dbefe39)
+
+## User Page
+
+## Manager Page
+
+## Friends Page
+### Full Sized Desktop
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/25763db1-3d7a-4fa5-88d5-639f0150d6f9)
+### Samsung Galaxy Fold
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/cb5eb275-c929-409f-844c-8f654f419084)
+
+
+## My Profile Page
+### Full Sized Desktop
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/e6c95764-8f6c-4c6a-8659-5925c69dafd6)
+### Samsung Galaxy S8+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/bdf659f9-4e81-455d-9cb2-87c32ccdea04)
+
+
 
