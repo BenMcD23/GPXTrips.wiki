@@ -71,6 +71,11 @@ Image Reference: https://en.wikipedia.org/wiki/File:Manchester_Street_Plan_2011.
 ### Unsubscribed-Account-Page
 <img width="1051" alt="Open Unsubscribed Page pdf jpeg" src="https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/f204dcaf-3723-4687-88fa-d7be6792e64c">
 
+## Sprint 3
+### Friends Page
+![IMG_0587](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/e4d115b2-4d34-4983-ba73-135c2212f689)
+
+
 
 # Conclusion
 Through collaboration and iterative user interface prototyping, we successfully developed a comprehensive set of wireframe models for our website. This process enabled us to combine the best ideas from each team member and select a design that meets the project requirements effectively. Moving forward, we will use these wireframes as a blueprint for the website's development.
