@@ -13,7 +13,8 @@
     - [User View](#User-View-V2)
     - [My Profile Page](#My-Profile-Page)
     - [Unsubscribed Account Page](#Unsubscribed-Account-Page)
-   
+  - [Sprint 3](#Sprint-3)
+    - [Friends Page](#Friends-Page)
 
 - [Conclusion](#Conclusion)
 - [References](#References)
