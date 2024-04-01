@@ -1,7 +1,9 @@
 # Responsiveness Testing
-A minor part of the product backlog was to make responsive. Aware of this, we made sure that every new UI page that we designed was created taking into account this features (by using bootstrap containers, etc.). Upon completion of all pages, to ensure we had satisfied the products responsiveness requirement, we undertook exhaustive testing on our UI, using google chrome dev tools.
+As per the project backlog, we have designed and implemented a user interface that is responsive in nature, using the bootstrap library and it's container feature. Now that all pages have been implemented, we move onto the testing of said pages to ensure that the responsiveness has been implemented successfully, and expose any potential issues before the deadline of the project. This is a very important feature to make the product accessible to those on smaller devices such as mobiles, ensuring a consistent experience to end users across all platforms.
 
-We will add 2 images for each page onto this wiki for each separate page that we test: one for showing what the UI looks like on a full sized desktop, and another showing what the UI looks like on an arbitrary mobile device. This will give a wide range of coverage as to how well we have implemented the responsiveness. Note: we will be doing more tests than this, but for the sake of conciseness, we will not post all the tests (but we will make sure to picture any that don't behave as expected).
+To do this testing, we will be using the developer tools supplied by Google Chrome (accessible by clicking f12 on windows). Using this, we will test each page of the website on a full-sized desktop, and on a arbitrary mobile device, ensuring proper function of the responsiveness of the website on both. Testing in this fashion will give a wide range of coverage as to how the website behaves on 2 very different screen sizes, which will (hopefully) validate our responsive design.
+
+Note: we will be doing more tests than this, but for the sake of conciseness, we will not post all the tests (but we will make sure to picture any that don't behave as expected).
 
 ## Table of Contents
 - [Registration Page](#Registration-Page)
