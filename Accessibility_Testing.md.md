@@ -21,6 +21,7 @@ Next, we move onto the testing of the login page. As seen below, this page yield
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/e0547c99-2763-4e07-b2e3-2b91c22ed747)
 
 ## Unsubscribed User Page
+See below the images for the testing of the unsubscribed user page (the page an unsubscribed user sees when logging in). As before, we see no errors, but this time as well no alerts, with the field set, form labels, aria labels and heading structure being positively tagged. We do however have one contrast error -> which is from the button. This is not an issue however, as the button has an aria-label and so this error can be ignored. So, putting this contrast error aside, we can conclude that this page is accessible, hence meeting the requirement of the backlog.
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/1957eaf0-d5d1-4d37-b72f-745290bc3962)
 
 ## User Page
