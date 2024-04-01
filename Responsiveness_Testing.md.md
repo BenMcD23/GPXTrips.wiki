@@ -29,6 +29,7 @@ Next, we move onto testing the login page for responsiveness. Below are the imag
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/92f27b88-237f-4e9a-ac42-c3690c8841e1)
 
 ## Unsubscribed User Page
+Next, we move onto testing the unsubscribed user page (which is the page a user sees if they log into the website without an active subscription). Below, find the images for said testing on a full-sized desktop screen, and then on an iPhone 14 Pro Max. As seen in the images, the page responds well to the decrease in size, again with all the fonts reducing in size, as well as the card and it's general contents, all while maintaining readability, and staying within the screen. Upon further testing of screens of different dimensions, this page showed no responsiveness issues, and hence again, we are satisfied that it meets the backlog responsiveness requirement.
 ### Full Sized Desktop
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/c317c444-2868-461f-ba39-15dc027ed397)
 ### iPhone 14 Pro Max
