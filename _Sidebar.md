@@ -9,7 +9,7 @@
 - [UI Design](front_end_design.md)
 
 ## UI Testing
-- [Responsiveness Testing](User_Interface_Testing.md)
+- [Responsiveness Testing](Responsiveness_Testing.md)
 
 ## Sprint 1 (12 February - 26 February)
 - [Pre-Sprint Meeting](First_Meeting.md)
