@@ -8,8 +8,8 @@
 - [Database Design](db_design.md)
 - [UI Design](front_end_design.md)
 
-## Testing
-- [UI Testing](User_Interface_Testing.md)
+## UI Testing
+- [Responsiveness Testing](User_Interface_Testing.md)
 
 ## Sprint 1 (12 February - 26 February)
 - [Pre-Sprint Meeting](First_Meeting.md)
