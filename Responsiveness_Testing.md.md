@@ -15,12 +15,14 @@ To do this testing, we will be using the developer tools supplied by Google Chro
 - [My Profile Page](#My-Profile-Page)
 
 ## Registration Page
+Below are the images for the testing of the registration page on a full-sized desktop screen, and then on a iPhone SE. As seen in the images, the registration page responds well to the change in dimensions, with the card reducing it's size to fit within the dimensions of the smaller screen and the font size changing appropriately. After further testing, this page showed no responsiveness issues, and hence we are satisfied that it meets the backlog responsiveness requirement.
 ### Full Sized Desktop
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/24c7a038-6fa3-485d-ba33-3f9f06836e87)
 ### iPhone SE 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/8cf717e8-77f5-4906-939c-af977f0c4289)
 
 ## Login Page
+Next, 
 ### Full Sized Desktop
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/1f1b8734-15c1-4d41-8fff-47a37d02b15e)
 ### Pixel 7
