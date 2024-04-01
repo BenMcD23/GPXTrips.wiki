@@ -17,6 +17,7 @@ First, we test the accessibility of the registration page. Below, find the image
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/d75195ce-95fb-4eb8-adc0-14229eb65cb1)
 
 ## Login Page
+Next, we move onto the testing of the login page. As seen below, this page yielded similar results to that of the registration page, with wave positively highlighting the form field labels, the heading structure, the fields being within a field set, resulting in 0 accessibility errors. Again, warnings (alerts) we displayed saying that some of the text should have been within heading tags, but we can disregard that as you can see clearly that they should not be headers. So, putting these misinterpreted "errors" aside, we can conclude that this page is accessible, hence meeting the requirement of the backlog.
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/e0547c99-2763-4e07-b2e3-2b91c22ed747)
 
 ## Unsubscribed User Page
