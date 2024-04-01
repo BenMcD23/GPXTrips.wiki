@@ -29,11 +29,15 @@ See below the images for the testing of the unsubscribed user page (the page an 
 ## Manager Page
 
 ## Friends Page
-Please see below the wave breakdown of the friends page. This time, we only have one warning (alert) -> a possible heading error (which can be ignored due to misinterpretation of the Wave Platform). We also have zero errors, with the form labels, structural elements an aria tags being positively identified. So, putting these misinterpreted "errors" aside, we can conclude that this page is accessible, hence meeting the requirement of the backlog.
+Please see below the wave breakdown of the friends page. This time, we only have one warning (alert) -> a possible heading error (which can be ignored due to misinterpretation of the Wave Platform). We also have zero errors, with the form labels, structural elements an aria tags being positively identified. So, putting this misinterpreted "error" aside, we can conclude that this page is accessible, hence meeting the requirement of the backlog.
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/1e2bd4ca-2589-4314-a533-f50b5bb2ec41)
 
 ## My Profile Page
+The final page we do accessibility testing on is that of the "my profile page". Please see the wave breakdown image of this test below. As before, we have a few "misinterpreted" heading errors (which can be disregarded). We also have zero errors, with the form labels, field sets, heading structure and aria-tags being positively identified. So, putting these misinterpreted "errors" aside, we can conclude that this page is accessible, hence meeting the requirement of the backlog.
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/40dd0dd4-a8d0-468a-bdfe-b4b3e6d592a3)
+
+# Conclusion
+
 
 
 
