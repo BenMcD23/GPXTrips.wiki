@@ -1,7 +1,7 @@
 # Documentation
 
 - [Website Operation Guide (Product Owner)](howto.md)
-- [Website Operation Guide (User)]()
+- [Website Operation Guide (User)](howtoUser.md)
 - [Revenue Estimation - How it works](Revenue_Estimation.md)
 ## Planning & Design
 - [Technical Design Document](Technical_Design_Document.md)
