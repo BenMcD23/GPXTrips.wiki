@@ -30,3 +30,5 @@
 - [Stand-Up 1](Sprint_3_StandUp_1.md)
 - [Stand-Up 2](Sprint_3_StandUp_2.md)
 - [Review Meeting](Sprint_3_Review.md)
+- [Final Backlog Check](Final_Backlog_Checklist.md)
+
