@@ -13,6 +13,12 @@ When clicking on a link to our website from the search engine, the user will fir
 5. (Optional Step): If the user wishes to return to the login/landing page at any point, they may press the "back" link:
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/86ae57e9-f722-46b5-ae65-8da037de7948)
 
-
-
 ## Logging into an existing account
+1. Enter email and password in the correct boxes. Tick "remember me" box if wish to skip login on future visits, and then click on the login button:
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/8ebc5d42-7e87-4acf-a280-484b2a98b045)
+
+## Viewing payment plan information
+1. Click on the "payment plans" navbar link in the left-hand card on the login page:
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/b0cb9a54-35dd-4728-b7bd-998a9393c34d)
+2. The user will then be able to see the following page:
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/2dbb09b8-64cf-4636-a7f0-f99ce4b9577f)
