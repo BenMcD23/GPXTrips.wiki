@@ -1,5 +1,13 @@
 # User Guide
-When clicking on a link to our website from the search engine, the user will first be sent to our landing/login page. This walkthrough will be based on the assumption that the user starts on this page.
+This purpose of this document is to give a step-by-step walkthrough of how a user would use our website. It goes through the basics of all features of our websites, so that a user that read this would be able to use all functionality provided by us.
+
+The guide that follows is based of the assumption that the user is currently on our login/landing page. We do this because this is the first view a new user will see when clicking on the link to the website from a search engine.
+
+# Tutorials
+- [Creating an Account](#Creating-an-account)
+- [Logging into an Existing Account](#Logging-into-an-existing-account)
+- [Viewing Payment Plan Information](#Viewing-payment-plan-information)
+
 
 ## Creating an account
 1. From the login/landing page click the "create one" link as shown in the image below. This will direct the user to create an account.
