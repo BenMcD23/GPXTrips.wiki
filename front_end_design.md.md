@@ -75,7 +75,7 @@ Image Reference: https://en.wikipedia.org/wiki/File:Manchester_Street_Plan_2011.
 ## Sprint 3
 ### Friends Page
 ![IMG_0587](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/e4d115b2-4d34-4983-ba73-135c2212f689)
-
+Image Reference: https://en.wikipedia.org/wiki/File:Manchester_Street_Plan_2011.jpg
 
 
 # Conclusion
