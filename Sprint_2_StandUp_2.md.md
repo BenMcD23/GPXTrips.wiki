@@ -4,7 +4,7 @@
 
 **Start Time:** 15:00
 
-**End Time:** 
+**End Time:** 16:00
 
 **Location:** Eddy Boyle 8.11
 
