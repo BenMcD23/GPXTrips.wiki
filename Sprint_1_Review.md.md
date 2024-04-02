@@ -4,7 +4,7 @@
 
 **Start Time:** 11:00
 
-**End Time:** 
+**End Time:** 12:00
 
 **Location:** Edward Boyle Library
 
