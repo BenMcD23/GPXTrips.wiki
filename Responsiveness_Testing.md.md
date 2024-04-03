@@ -13,8 +13,8 @@ To do this testing, we will be using the developer tools supplied by Google Chro
 - [Friends Page](#Friends-Page)
 - [My Profile Page](#My-Profile-Page)
 - [Manager Home Page](#Manager-Home-Page)
-- [Manager Revenue Page](#Manager-Revenue-Page)
 - [Manager Users Managemenent Page](#Manager-User-Page)
+- [Manager Revenue Page](#Manager-Revenue-Page)
 
 ## Registration Page
 Below are the images for the testing of the registration page on a full-sized desktop screen, and then on a iPhone SE. As seen in the images, the registration page responds well to the change in dimensions, with the card reducing it's size to fit within the dimensions of the smaller screen and the font size changing appropriately. After further testing, this page showed no responsiveness issues, and hence we are satisfied that it meets the backlog responsiveness requirement.
@@ -60,7 +60,7 @@ Finally, below please find the images for the testing of the "my profile" page o
 ### Samsung Galaxy S8+
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/bdf659f9-4e81-455d-9cb2-87c32ccdea04)
 
-## Manager Main Page
+## Manager Home Page
 Below find the Main Manager page. This page is shown after a manager appears. It consists of a simple layout and managers can easily access any of the funcitons available on the menu. The most important bit are the oval squares and the have been implemented to resize on smaller screens to ensure they are fully visible. IPhone 11 Pro is a medium size phone that we use to show how the page correctly resizes.
 
 ### Full Sized Desktop
