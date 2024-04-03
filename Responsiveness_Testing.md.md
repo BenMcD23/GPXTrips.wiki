@@ -38,7 +38,7 @@ Next, we move onto testing the unsubscribed user page (which is the page a user 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/7e038bba-3951-4890-9453-a1652dbefe39)
 
 ## User Page
-This is the main page that the user is redirected to after login.
+This is the main page that the user is redirected to after login (provided they are subscribed). This is the page users interacts with the most, and hence it has a high importance in terms of responsiveness. From this page the user can upload GPX routes and manage them accordingly. The pop-up table allows the user to choose which routes to appear in the map and also allow them to make their friend's also appear. The table adapts to the screen size, and the table management button changes position in the screen also based on the screen size.
 ### Full Sized Desktop
 ![FULL-MAINUSER](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/b7fec7ac-bace-4cfb-b99d-ac5bcfd4eef0)
 
@@ -61,7 +61,7 @@ Finally, below please find the images for the testing of the "my profile" page o
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/bdf659f9-4e81-455d-9cb2-87c32ccdea04)
 
 ## Manager Main Page
-Below find the responsiveness the Main Manager page. This is 
+Below find the Main Manager page. This page is shown after a manager appears. It consists of a simple layout and managers can easily access any of the funcitons available on the menu. The most important bit are the oval squares and the have been implemented to resize on smaller screens to ensure they are fully visible. IPhone 11 Pro is a medium size phone that we use to show how the page correctly resizes.
 
 ### Full Sized Desktop
 ![FULL-MANAGER-HOME](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/25ed0709-4c02-4d06-a45d-043db930db22)
@@ -69,16 +69,15 @@ Below find the responsiveness the Main Manager page. This is
 ![PHONE-MANAGER-HOME](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/405b9e5b-b83f-4000-b4ed-07951429e4a8)
 
 ### Manager User Page
-This is the page dedicated to managing registered users. 
+This is the page dedicated to managing registered users. It mainly consists of a table that contains all the registered users. The table contains a lot of fields. All fields are visible at once on a big screen (such as Full Sized Desktop) but some of them are hidden on smaller screens. They are easily scrollable so mobile users will have easy access to them regardless. Iphone SE has one of the smallest screens of the brand, and the image shows of the page is still visible.
 ### Full Sized Desktop
 ![FULL-USER](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/0060b684-6e3a-487f-99a8-d7f994a8128e)
 
 ### IPhone SE 2nd Generation
-
 ![PHONE-USER](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/695d10d1-550c-4f4f-b315-c8529ef7f0ae)
 
 ### Manager Revenue Page
-This page provides information about the business's financial status. It contains two features; one that projects future revenue estimates and the other provides information about past revenue
+This page provides information about the business's financial status. It contains two features; one that projects future revenue estimates and the other provides information about past revenue. This page is very dynamic and we made use of some special Bootstrap Containers to ensure they can show any ammount of data. The columns on the Past Revenue page, take most of the screen's height whereas on the Future Projection Page, the line will take most the screen's width. The values on the left hand side change based on the ammounts collected/projected and will always appear on the left side of the screen (regardless of the screen size).
 
 ### Full Sized Desktop (Past-Revenue & Revenue Projection)
 ![FULL-REVENUE1](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/9eb54d73-af3f-4e11-a105-5e5079aaa9e1)
