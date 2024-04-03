@@ -10,9 +10,11 @@ To do this testing, we will be using the developer tools supplied by Google Chro
 - [Login Page](#Login-page)
 - [Unsubscribed User Page](#Unsubscribed-User-Page)
 - [User Page](#User-Page)
-- [Manager Page](#Manager-Page)
 - [Friends Page](#Friends-Page)
 - [My Profile Page](#My-Profile-Page)
+- [Manager Home Page](#Manager-Home-Page)
+- [Manager Revenue Page](#Manager-Revenue-Page)
+- [Manager Users Managemenent Page](#Manager-User-Page)
 
 ## Registration Page
 Below are the images for the testing of the registration page on a full-sized desktop screen, and then on a iPhone SE. As seen in the images, the registration page responds well to the change in dimensions, with the card reducing it's size to fit within the dimensions of the smaller screen and the font size changing appropriately. After further testing, this page showed no responsiveness issues, and hence we are satisfied that it meets the backlog responsiveness requirement.
@@ -36,8 +38,12 @@ Next, we move onto testing the unsubscribed user page (which is the page a user 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/7e038bba-3951-4890-9453-a1652dbefe39)
 
 ## User Page
+This is the main page that the user is redirected to after login.
+### Full Sized Desktop
+![FULL-MAINUSER](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/b7fec7ac-bace-4cfb-b99d-ac5bcfd4eef0)
 
-## Manager Page
+### Apple IPad 
+![PHONE-MAINUSER](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/64e3446e-5b77-4dfb-b8c4-5301dd503492) 
 
 ## Friends Page
 Below, please find images for the testing of the friends page on both a full-sized desktop screen and a Samsung Galaxy Fold. As shown in the images, the page responded effectively with the decrease in size, with the card shrinking to match the screen size, and the font doing the same. The navbar within the card and the one at the top of the page also shrunk down as expected, with them turning into a button, which toggles a drop down menu as seen in the second picture. Upon further testing of screens of different dimensions, this page showed no responsiveness issues, and hence again, we are satisfied that it meets the backlog responsiveness requirement.
@@ -48,10 +54,38 @@ Below, please find images for the testing of the friends page on both a full-siz
 
 ## My Profile Page
 Finally, below please find the images for the testing of the "my profile" page on both a full sized desktop and a Samsung Galaxy S8+. As per the test on the friends page, the page responded as expected to the changes of the pages dimensions, with the font size decreasing, and the car shrinking to fit the screen. A similar expected behaviour was noted with the navbar turning into a button (as expected). Upon further testing of screens of different dimensions, this page showed no responsiveness issues, and hence again, we are satisfied that it meets the backlog responsiveness requirement.
+
 ### Full Sized Desktop
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/e6c95764-8f6c-4c6a-8659-5925c69dafd6)
 ### Samsung Galaxy S8+
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/bdf659f9-4e81-455d-9cb2-87c32ccdea04)
+
+## Manager Main Page
+Below find the responsiveness the Main Manager page. This is 
+
+### Full Sized Desktop
+![FULL-MANAGER-HOME](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/25ed0709-4c02-4d06-a45d-043db930db22)
+### IPhone 11 Pro
+![PHONE-MANAGER-HOME](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/405b9e5b-b83f-4000-b4ed-07951429e4a8)
+
+### Manager User Page
+This is the page dedicated to managing registered users. 
+### Full Sized Desktop
+![FULL-USER](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/0060b684-6e3a-487f-99a8-d7f994a8128e)
+
+### IPhone SE 2nd Generation
+
+![PHONE-USER](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/695d10d1-550c-4f4f-b315-c8529ef7f0ae)
+
+### Manager Revenue Page
+This page provides information about the business's financial status. It contains two features; one that projects future revenue estimates and the other provides information about past revenue
+
+### Full Sized Desktop (Past-Revenue & Revenue Projection)
+![FULL-REVENUE1](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/9eb54d73-af3f-4e11-a105-5e5079aaa9e1)
+![FULL-REVENUE2](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/4011bc94-433e-46cb-80e3-cc0ff4e82291)
+
+### IPhone 12
+![PHONE-REVENUE1_2](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/bc9d8dbd-7aa1-4817-a9a2-39391df2eb4a)
 
 # Conclusion
 After the exhaustive testing showcased above, we are happy as a team that the responsiveness backlog item has been implemented successfully, and hence we are happy to mark that issue as completed.
