@@ -55,20 +55,20 @@ The tutorials that follow are based of the assumption that the user starts on ou
 
 1. Navigate to 'Friends' on navigation bar
 2. Add friends by selecting 'Search' and searching their email address
-![image](https://prnt.sc/ToEqpt0bSsnv)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/d95bb450-b683-41ff-a55a-0edcb72f29b9)
 3. Click add friend
 4. The other user must accept your request
 5. Accept or decline any incoming requests by clicking 'Incoming Requests'
-![image](https://prnt.sc/fzZTkJN2bP9K)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/45dd6f37-696e-441b-ba65-dbf7449c5e07)
 6. View friends by clicking 'My Friends'
 7. Remove friends by clicking 'Remove'
-![image](https://prnt.sc/eeWJTcIlnN_v)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/4f6e2a5f-4057-46bc-8685-b52a46f6618a)
 
 ## Viewing your friends' routes
 
 1. Navigate to the map screen by clicking 'Home' on the navigation bar
 2. Click 'View & Manage GPX Routes'
 3. Click 'Friend Routes
-![image](https://prnt.sc/L2AnFT5LUE35)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/a150b0de-79d2-4100-bab8-dc000fa9c004)
 4. Tick 'Display' for any routes that you would like to view 
-![image](https://prnt.sc/KVCXuZYuybT8)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/24d35ddd-c460-407c-b43a-246929d22f1e)
