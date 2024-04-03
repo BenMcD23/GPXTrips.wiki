@@ -4,6 +4,10 @@ Stripe's API already includes all neccessary payment form validation and card ve
 It is not possible to automatically test the stripe integration due to the requirement of running a local server to handle webhook requests.
 Therefore, we manually test our Stripe integration here.
 
+Tools:
+- Stripe dashboard
+- Stripe CLI
+
 Test Plan:
 1. Subscribe button takes user to checkout
 2. Completing checkout incorrectly has no effect
