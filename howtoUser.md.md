@@ -68,7 +68,7 @@ The tutorials that follow are based of the assumption that the user starts on ou
 
 1. Navigate to the map screen by clicking 'Home' on the navigation bar
 2. Click 'View & Manage GPX Routes'
-3. Click 'Friend Routes
+3. Click 'Friend Routes'
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/a150b0de-79d2-4100-bab8-dc000fa9c004)
 4. Tick 'Display' for any routes that you would like to view 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/24d35ddd-c460-407c-b43a-246929d22f1e)
