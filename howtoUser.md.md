@@ -37,10 +37,38 @@ The tutorials that follow are based of the assumption that the user starts on ou
 
 ## Starting a subscription
 
+1. Select your chosen subscription plan and click subscribe
+2. Complete Stripe payment form and click subscribe
+
 ## Cancelling your subscription
+
+1. Select 'Profile' on navigation bar
+2. Click 'Cancel subscription'
 
 ## Changing payment tarrifs
 
+1. Cancel your subscription as above
+2. Click 'Renew Subscription'
+3. Start a new subscription to your desired plan as above
+
 ## Adding and managing friends
 
+1. Navigate to 'Friends' on navigation bar
+2. Add friends by selecting 'Search' and searching their email address
+![image](https://prnt.sc/ToEqpt0bSsnv)
+3. Click add friend
+4. The other user must accept your request
+5. Accept or decline any incoming requests by clicking 'Incoming Requests'
+![image](https://prnt.sc/fzZTkJN2bP9K)
+6. View friends by clicking 'My Friends'
+7. Remove friends by clicking 'Remove'
+![image](https://prnt.sc/eeWJTcIlnN_v)
+
 ## Viewing your friends' routes
+
+1. Navigate to the map screen by clicking 'Home' on the navigation bar
+2. Click 'View & Manage GPX Routes'
+3. Click 'Friend Routes
+![image](https://prnt.sc/L2AnFT5LUE35)
+4. Tick 'Display' for any routes that you would like to view 
+![image](https://prnt.sc/KVCXuZYuybT8)
