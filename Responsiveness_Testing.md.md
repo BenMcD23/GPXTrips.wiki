@@ -68,7 +68,7 @@ Below find the Main Manager page. This page is shown after a manager appears. It
 ### IPhone 11 Pro
 ![PHONE-MANAGER-HOME](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/405b9e5b-b83f-4000-b4ed-07951429e4a8)
 
-### Manager User Page
+## Manager User Page
 This is the page dedicated to managing registered users. It mainly consists of a table that contains all the registered users. The table contains a lot of fields. All fields are visible at once on a big screen (such as Full Sized Desktop) but some of them are hidden on smaller screens. They are easily scrollable so mobile users will have easy access to them regardless. Iphone SE has one of the smallest screens of the brand, and the image shows of the page is still visible.
 ### Full Sized Desktop
 ![FULL-USER](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/0060b684-6e3a-487f-99a8-d7f994a8128e)
@@ -76,7 +76,7 @@ This is the page dedicated to managing registered users. It mainly consists of a
 ### IPhone SE 2nd Generation
 ![PHONE-USER](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/695d10d1-550c-4f4f-b315-c8529ef7f0ae)
 
-### Manager Revenue Page
+## Manager Revenue Page
 This page provides information about the business's financial status. It contains two features; one that projects future revenue estimates and the other provides information about past revenue. This page is very dynamic and we made use of some special Bootstrap Containers to ensure they can show any ammount of data. The columns on the Past Revenue page, take most of the screen's height whereas on the Future Projection Page, the line will take most the screen's width. The values on the left hand side change based on the ammounts collected/projected and will always appear on the left side of the screen (regardless of the screen size).
 
 ### Full Sized Desktop (Past-Revenue & Revenue Projection)
