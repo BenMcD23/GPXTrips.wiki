@@ -7,6 +7,11 @@ The tutorials that follow are based of the assumption that the user starts on ou
 - [Creating an Account](#Creating-an-account)
 - [Logging into an Existing Account](#Logging-into-an-existing-account)
 - [Viewing Payment Plan Information](#Viewing-payment-plan-information)
+- [Starting a subscription](#Starting-a-subscription)
+- [Cancelling your subscription](#Cancelling-your-subscription)
+- [Changing payment tarrifs](#Changing-payment-tarrifs)
+- [Adding and managing friends](#Adding-and-managing-friends)
+- [Viewing your friends' routes](#Viewing-your-friends'-routes)
 
 ## Creating an account
 1. On the login/landing page click the "create one" link as shown in the image below. This will direct the user to the registration page.
@@ -29,3 +34,13 @@ The tutorials that follow are based of the assumption that the user starts on ou
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/b0cb9a54-35dd-4728-b7bd-998a9393c34d)
 2. Upon clicking that link, the user should be able to see all payment plan information as pictured below:
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/2dbb09b8-64cf-4636-a7f0-f99ce4b9577f)
+
+## Starting a subscription
+
+## Cancelling your subscription
+
+## Changing payment tarrifs
+
+## Adding and managing friends
+
+## Viewing your friends' routes
