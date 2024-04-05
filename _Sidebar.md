@@ -13,6 +13,9 @@
 - [Responsiveness Testing](Responsiveness_Testing.md)
 - [Accessibility Testing](Accessibility_Testing.md)
 
+## Stripe Testing
+- [Integration Testing][Stripe_Integration_Testing.md)
+
 ## Sprint 1 (12 February - 26 February)
 - [Pre-Sprint Meeting](First_Meeting.md)
 - [Planning Meeting](Sprint_1_Planning.md)
