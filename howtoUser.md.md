@@ -37,18 +37,26 @@ The tutorials that follow are based of the assumption that the user starts on ou
 
 ## Starting a subscription
 
-1. Select your chosen subscription plan and click subscribe
-2. Complete Stripe payment form and click subscribe
+1. Register or log in to your account
+2. Select your chosen subscription plan and click subscribe
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/18d36e02-8a17-426c-a4bc-835a155dabd5)
+
+3. Complete Stripe payment form and click subscribe
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/8de6a5b3-2f80-42f7-9014-3893a86a33e5)
+
 
 ## Cancelling your subscription
 
 1. Select 'Profile' on navigation bar
 2. Click 'Cancel subscription'
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/916f4a44-079e-449b-ac1a-f6bf67e4014c)
 
 ## Changing payment tarrifs
 
 1. Cancel your subscription as above
 2. Click 'Renew Subscription'
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/700e2852-d62a-4465-98c0-330c1af79486)
+
 3. Start a new subscription to your desired plan as above
 
 ## Adding and managing friends
