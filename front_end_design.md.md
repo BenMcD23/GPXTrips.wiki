@@ -113,6 +113,6 @@ All our wireframes are conform WCAG Standards (available from R3) and will be im
   - "Defence Against theDark Arts Patterns"
   By Dr Julian Brooks, Dr Samson Fabiyi. 
 
-[R1] - https://www.coursera.org/articles/ui-vs-ux-design
-[R2] - https://app.uxcel.com/glossary/interaction-design
-[R3] - https://www.w3.org/WAI/WCAG22/quickref/?versions=2.1
+- [R1] - https://www.coursera.org/articles/ui-vs-ux-design
+- [R2] - https://app.uxcel.com/glossary/interaction-design
+- [R3] - https://www.w3.org/WAI/WCAG22/quickref/?versions=2.1
