@@ -6,8 +6,6 @@ This Wiki Page is designed to explain to Product Owners how to set-up and run th
 ## Table of Contents
 1. [Set Up Your Website](#set-up-personal-website)
 2. [User Management](#user-management)
-3. [User Operation](#user-operation)
-4. [Troubleshooting And Common Errors](#troubleshooting-and-common-errors)
 
 ## Setting Up Your Website
 1. Head to our Docker Container (available from: ) and download the container to your local machine.
