@@ -25,9 +25,7 @@ This document outlines the wireframe design process undertaken by the front-end 
 # Design Process
 In an effort to enhance user experience and functionality, our team is continuosly creating and refining prototypes and userframes to define the user interface for our website. Firstly, we conduct comprehensive user research and analysis to understand the preferences, behaviors, and needs of our target audience (these vary fromm cyclists, to explorers etc.). This insight guides our initial design concepts. Subsequently, we employ iterative design processes, incorporating feedback from other team members. This iterative approach allows us to fine-tune our designs, ensuring they align with user expectations and requirements. Additionally, we prioritise usability, accessibility, and visual appeal in our selection process, aiming to create an intuitive and engaging interface that enhances the overall user experience. 
 
-[DRAW AND ADD UI SKETCHES.(SEE UI COMP2811 Lecture Slides)]
-
-All our wireframes are conform WCAG Standards (available from https://www.w3.org/WAI/WCAG22/quickref/?versions=2.1) and will be implemented accordingly. Adhering to WCAG standards is crucial as it ensures web content is accessible to all users, including those with disabilities. It promotes inclusivity, enhances user experience. By following these standards, websites become more usable, reaching a wider audience and improving overall user satisfaction. (https://www.editorandpublisher.com/stories/full-digital-accessibility-may-come-down-to-one-line-of-code,245399)
+Below is a series of steps we used:
 
 1. **Brainstorming and Ideation**: We began by brainstorming ideas and sketching rough wireframes individually. Both Joe and Fidele created a wireframe design for each page, allowing both of them to contribute their own ideas for the website's layout and features. 
  
@@ -39,7 +37,15 @@ All our wireframes are conform WCAG Standards (available from https://www.w3.org
 
 5. **Merge and Selection**: After two rounds of iteration, we merged the most promising elements from each wireframe into a single composite design for each individual page. The result of this can be seen below.
 
-# Wireframes
+#Interaction Design (IxD)
+As part of our design and continuos improvement of our User Experience (UX), we made an interaction design, rooted in a people-centred approach. We researched the unique needs, preferences and behaviours of our potential users is key to successing in this phase of the design. By conducting research on the web and reading about how successful website structed and completed their UI design, we made sure that our solution is intuitive, accessible and meaningful. Through iterative design cycles, we redifined our prototypes to prioritise usability and clarity, we strongly believe they have a huge inmpact on the overall experience. These steps were crucial to producing wireframes that embraced intuitive interactions and guided users through the website effortlessly.
+The image below from https://app.uxcel.com/glossary/interaction-design shows a summary of the actions we performed:
+![InteractionDesign](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/0862573b-0fd1-42c5-b7b1-9aaf5aa2c8ae)
+
+
+All our wireframes are conform WCAG Standards (available from https://www.w3.org/WAI/WCAG22/quickref/?versions=2.1) and will be implemented accordingly. Adhering to WCAG standards is crucial as it ensures web content is accessible to all users, including those with disabilities. It promotes inclusivity, enhances user experience. By following these standards, websites become more usable, reaching a wider audience and improving overall user satisfaction. (https://www.editorandpublisher.com/stories/full-digital-accessibility-may-come-down-to-one-line-of-code,245399)
+
+# Wireframes & Prototypes
 ## Sprint-1
 
 ### Registration-Page
@@ -84,3 +90,5 @@ Through collaboration and iterative user interface prototyping, we successfully 
 
 
 # References
+
+User Interfaces COMP2811 Lecture : "Frameworks & Principles that Consider Affect in UI" - Lecture 10
