@@ -3,7 +3,9 @@
 ## Table of Contents
 - [Introduction](#Introduction)
 - [Design Process](#Design-Process)
-- [Wireframes](#Wireframes)
+  - [User Experience](#User-Experience)
+  - [Interaction Design (IxD)](#Interaction-Design-(IxD))
+- [Wireframes & Prototypes](#Wireframes)
   - [Sprint 1](#Sprint-1)
     - [Registration Page](#Registration-Page)
     - [Login Page](#Login-Page)
@@ -37,13 +39,28 @@ Below is a series of steps we used:
 
 5. **Merge and Selection**: After two rounds of iteration, we merged the most promising elements from each wireframe into a single composite design for each individual page. The result of this can be seen below.
 
-#Interaction Design (IxD)
+## User Experience (UX)
+User Experience is measuere of the experience that one has when interacting and using our website to access the services provided by it. It has a wide range of factors, namely: usability , accessibility, desirability and satisfaction.
+
+**Usability**: One of the most important aspects of UX Design is the ease of usage. This means that it comprises of a logical workflow and the website is east to use. 
+
+**Accessibility**: Every UI Design must priorise accessibility. This ensures that the website is accessible to users of all abilities. This includes users that may have diabilities such as visual impairments, motor impairments or cognitive disabilities.
+
+**Consistency**: Consistency in styling (e.g. Bootstrap), terminology help users understand and predict how the website works. Consistent design patterns across the website have significant positive impact on learnability and usability.
+
+**Responsiveness**: Responsiveness ensures that the product reacts quickly to user input (AJAX during development), reducing waiting and improving the overall experience. We are also designing the website so it works on all types of screens.
+
+**Simplicity**: Simplicity in our desing has been strategically chosen to improve UX. It involves removing unnecessary elements and complexity from the interface. This makes the website easier to get used to leading to better User Experiences.
+
+
+The image below from (R1) shows the key factors that affected our design:
+![UX_vs_UI_2](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/6fc14a53-339d-4ae0-92e9-6c76abc68f32)
+
+
+## Interaction Design (IxD)
 As part of our design and continuos improvement of our User Experience (UX), we made an interaction design, rooted in a people-centred approach. We researched the unique needs, preferences and behaviours of our potential users is key to successing in this phase of the design. By conducting research on the web and reading about how successful website structed and completed their UI design, we made sure that our solution is intuitive, accessible and meaningful. Through iterative design cycles, we redifined our prototypes to prioritise usability and clarity, we strongly believe they have a huge inmpact on the overall experience. These steps were crucial to producing wireframes that embraced intuitive interactions and guided users through the website effortlessly.
-The image below from https://app.uxcel.com/glossary/interaction-design shows a summary of the actions we performed:
+The image below from (R2) shows a summary of the actions we performed:
 ![InteractionDesign](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/0862573b-0fd1-42c5-b7b1-9aaf5aa2c8ae)
-
-
-All our wireframes are conform WCAG Standards (available from https://www.w3.org/WAI/WCAG22/quickref/?versions=2.1) and will be implemented accordingly. Adhering to WCAG standards is crucial as it ensures web content is accessible to all users, including those with disabilities. It promotes inclusivity, enhances user experience. By following these standards, websites become more usable, reaching a wider audience and improving overall user satisfaction. (https://www.editorandpublisher.com/stories/full-digital-accessibility-may-come-down-to-one-line-of-code,245399)
 
 # Wireframes & Prototypes
 ## Sprint-1
@@ -85,10 +102,17 @@ Image Reference: https://en.wikipedia.org/wiki/File:Manchester_Street_Plan_2011.
 
 
 # Conclusion
-Through collaboration and iterative user interface prototyping, we successfully developed a comprehensive set of wireframe models for our website. This process enabled us to combine the best ideas from each team member and select a design that meets the project requirements effectively. Moving forward, we will use these wireframes as a blueprint for the website's development.
-
+Through collaboration and iterative user interface prototyping, we successfully developed a comprehensive set of wireframe models for our website. This process enabled us to combine the best ideas from each team member and select a design that meets the project requirements effectively.
+All our wireframes are conform WCAG Standards (available from R3) and will be implemented accordingly. Adhering to WCAG standards is crucial as it ensures web content is accessible to all users, including those with disabilities. It promotes inclusivity, enhances user experience. By following these standards, websites become more usable, reaching a wider audience and improving overall user satisfaction. (https://www.editorandpublisher.com/stories/full-digital-accessibility-may-come-down-to-one-line-of-code,245399)
 
 
 # References
+- User Interfaces COMP2811 2023/2024 Lectures 6a to 8b:  
+  - "Frameworks & Principles that Consider Affect in UI". 
+  - "The I.D Process" 
+  - "Defence Against theDark Arts Patterns"
+  By Dr Julian Brooks, Dr Samson Fabiyi. 
 
-User Interfaces COMP2811 Lecture : "Frameworks & Principles that Consider Affect in UI" - Lecture 10
+[R1] - https://www.coursera.org/articles/ui-vs-ux-design
+[R2] - https://app.uxcel.com/glossary/interaction-design
+[R3] - https://www.w3.org/WAI/WCAG22/quickref/?versions=2.1
