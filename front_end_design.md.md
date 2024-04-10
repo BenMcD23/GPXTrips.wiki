@@ -4,7 +4,7 @@
 - [Introduction](#Introduction)
 - [Design Process](#Design-Process)
   - [User Experience](#User-Experience)
-  - [Interaction Design (IxD)](#Interaction-Design-(IxD))
+  - [Interaction Design](#Interaction-Design)
 - [Wireframes & Prototypes](#Wireframes)
   - [Sprint 1](#Sprint-1)
     - [Registration Page](#Registration-Page)
@@ -39,8 +39,8 @@ Below is a series of steps we used:
 
 5. **Merge and Selection**: After two rounds of iteration, we merged the most promising elements from each wireframe into a single composite design for each individual page. The result of this can be seen below.
 
-## User Experience (UX)
-User Experience is measuere of the experience that one has when interacting and using our website to access the services provided by it. It has a wide range of factors, namely: usability , accessibility, desirability and satisfaction.
+## User Experience
+User Experience (UX) is measuere of the experience that one has when interacting and using our website to access the services provided by it. It has a wide range of factors, namely: usability , accessibility, desirability and satisfaction.
 
 **Usability**: One of the most important aspects of UX Design is the ease of usage. This means that it comprises of a logical workflow and the website is east to use. 
 
@@ -57,8 +57,8 @@ The image below from (R1) shows the key factors that affected our design:
 ![UX_vs_UI_2](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/6fc14a53-339d-4ae0-92e9-6c76abc68f32)
 
 
-## Interaction Design (IxD)
-As part of our design and continuos improvement of our User Experience (UX), we made an interaction design, rooted in a people-centred approach. We researched the unique needs, preferences and behaviours of our potential users is key to successing in this phase of the design. By conducting research on the web and reading about how successful website structed and completed their UI design, we made sure that our solution is intuitive, accessible and meaningful. Through iterative design cycles, we redifined our prototypes to prioritise usability and clarity, we strongly believe they have a huge inmpact on the overall experience. These steps were crucial to producing wireframes that embraced intuitive interactions and guided users through the website effortlessly.
+## Interaction Design
+As part of our design and continuos improvement of our User Experience (UX), we made an Interaction Design (IxD), rooted in a people-centred approach. We researched the unique needs, preferences and behaviours of our potential users is key to successing in this phase of the design. By conducting research on the web and reading about how successful website structed and completed their UI design, we made sure that our solution is intuitive, accessible and meaningful. Through iterative design cycles, we redifined our prototypes to prioritise usability and clarity, we strongly believe they have a huge inmpact on the overall experience. These steps were crucial to producing wireframes that embraced intuitive interactions and guided users through the website effortlessly.
 The image below from (R2) shows a summary of the actions we performed:
 ![InteractionDesign](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/0862573b-0fd1-42c5-b7b1-9aaf5aa2c8ae)
 
