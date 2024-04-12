@@ -5,7 +5,7 @@
 - [Design Process](#Design-Process)
   - [User Experience](#User-Experience)
   - [Interaction Design](#Interaction-Design)
-- [Wireframes & Prototypes](#Wireframes)
+- [Wireframes & Prototypes](#Wireframes & Prototypes)
   - [Sprint 1](#Sprint-1)
     - [Registration Page](#Registration-Page)
     - [Login Page](#Login-Page)
