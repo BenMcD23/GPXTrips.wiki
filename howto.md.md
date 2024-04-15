@@ -28,7 +28,7 @@ You will be directed to [Manager Dashboard](#manager-dashboard) after successful
 
 ## Manager Dashboard
 As you reach this screen, you will be presented with 3 main options. These make up the **Product Owner (PO)** funcitonality of the website that will allow manaers to manage the service they provide successfully. 
-**View and Manage Registered Users, View Revenue & Estimates, Amend Pricing Information**.
+[View and Manage Registered Users](#user-management), [View Revenue & Estimates](view-revenue-and-estimates), [Amend Pricing Information](edit-prices).
 
 <img width="1147" alt="Manager-2" src="https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/7f49fe7b-88c1-490f-a363-71503f38f95a">
 
