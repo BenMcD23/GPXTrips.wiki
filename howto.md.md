@@ -1,4 +1,4 @@
-# Website Operation Guide
+# Manager Operation Guide
 
 ## Introduction
 This Wiki Page is designed to explain to Product Owners how to set-up and run their website.
