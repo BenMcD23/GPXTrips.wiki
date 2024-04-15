@@ -20,7 +20,7 @@ This Wiki Page is designed to explain to Product Owners how to set-up and run th
 5. Using your favorite browser navigate to **http:\\localhost:5000**.
 6. Once presented with the **Login Page**, insert the following information to access the website (as a Manager): Username: , Password:
 
-## Manger Login
+## Manager Login
 Once you access your website (either though http:\\localhost:5000 or .pythonanywhere.com), you will be shown the login page as seen below. This page is where you will insert the login details you received from the Development Team. Should you have lost this information or need any help, do not esitate to contact any member of the team using the contact information available on the Main Wiki Page.
 <img width="1141" alt="Manager-1" src="https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/4369f3a7-3024-4562-8c7a-8fc24ddb4c0b">
 
