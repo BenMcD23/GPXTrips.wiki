@@ -15,17 +15,18 @@ One page is where the manager can display info about revenue, this includes past
 There is also another page, where the manager can see all users accounts and perform actions, such as deactivation, on the accounts.
 
 # 2. Solution Requirements
-_Briefly describe what is required of a solution which addresses the problem. Try to steer clear of the how (implementation detail) and concentrate on what is required any solution in order to address the problem outlined above._
-
 ## Stakeholder 1 - User
 We need to create a web application, this application allows users to register an account. The users can then login and purchase a plan to use the website.
 
 While the user hasn’t purchased a plan, the purchase plan page is the only page the user will be able to access other than the login and register page.
-(MIGHT NEED TO CHANGE)
 
 After the user has purchased a plan, they can upload GPX track files and map them on the map. They can display multiple tracks on the page at the same time, including their friends’ tracks.
 
-On a user profile management page, the user can change/cancel their subscription, add friends (other stuff this page will do, don’t know fully yet).
+Friends will be added through a separate friend management page, with them being able to add and remove friends.
+
+On a user profile management page, the user can change/cancel their subscription and change their password and email.
+
+
 
 ## Stakeholder 2 - Manager/Owner
 This section can only be accessed by 1 individual account.
