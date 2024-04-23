@@ -41,10 +41,10 @@ From this page the PO can see all users that have registered an account with the
 ## View Revenue and Estimates
 The aim of this page to provide the PO with information about the economic status of their business. The page consists of two graphs , **Past Revenue** and **Revenue Estimates**. To switch between the two graphs, the drop-down list on the top-left is to be used. The page is scrollable and the bottom of the page also consists of calculations. 
 
-###Future Revenue
+### Future Revenue
 <img width="1147" alt="Manager-2 1" src="https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/d71ea861-0d7e-4586-a1dc-ef3ae807bd46">
 
-###Past Revenue
+### Past Revenue
 <img width="1453" alt="Manager-2 2" src="https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124074058/a4b65cb0-dc1f-41eb-9584-4289941270dc">
 
 ## Edit Prices
