@@ -52,7 +52,7 @@ The out-of-scope items that we will add if time allows will be:
 
 This is an abstracted component diagram, there are a few templates/views missing, but these function in similar ways to the ones displayed.
 ## Implementation Diagram
-![UML Implementation Diagram](https://ucarecdn.com/302e7725-5e4e-4988-b8aa-b7a08947f500/-/preview/1000x245/)
+![UML Implementation Diagram](https://ucarecdn.com/722c55e6-4e91-4922-9e05-12c903f908d2/-/preview/1000x245/)
 
 The manager view is displayed by logging in with the manager login.
 
