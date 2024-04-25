@@ -3,7 +3,7 @@
 ## Stakeholder 1 - User
 We need the design a system where end users can create an account and login. They then need to purchase a subscription to use the services.
 
-The user can then upload GPX track files, which are then saved to their account. The user can then map these GPX tracks on a map.
+The user can then upload GPX track files, which are then saved to their account. The user can then map these GPX tracks on a map and download these files if required.
 
 The user can also add other users as friends and then map their friends uploaded GPX tracks.
 
@@ -29,7 +29,7 @@ On a user profile management page, the user can change/cancel their subscription
 
 
 ## Stakeholder 2 - Manager/Owner
-This section can only be accessed by 1 individual account.
+This section can only be accessed by 1 individual account initially, this account can then make other accounts manager accounts through the user management page.
 
 There will be a page where the manager can display statistics such as the revenue between the managers selected dates and the future estimated revenue.
 
@@ -52,7 +52,7 @@ The out-of-scope items that we will add if time allows will be:
 
 This is an abstracted component diagram, there are a few templates/views missing, but these function in similar ways to the ones displayed.
 ## Implementation Diagram
-![UML Implementation Diagram](https://ucarecdn.com/77bf31ae-d668-4dfe-8d43-2c263950cd44/-/preview/654x261/)
+![UML Implementation Diagram](https://ucarecdn.com/302e7725-5e4e-4988-b8aa-b7a08947f500/-/preview/1000x245/)
 
 The manager view is displayed by logging in with the manager login.
 
@@ -87,6 +87,7 @@ The general work required for the system in order:
 1. Creating the database, so we can implement login system/upload GPX.
 1. Implementing the login system (bring together front-end design + database).
 1. Implementing the GPX file upload + mapping the GPX tracks.
+1. Implementing GPX file download.
 1. Creating the manager front end HTML/CSS/JavaScript.
 1. Making the manager view only accessible to manager.
 1. Implementing the statistics and other information into the manager front end (database).
