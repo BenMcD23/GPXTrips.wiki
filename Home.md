@@ -69,5 +69,5 @@ We will be using an Extreme Programming (XP) approach (more specifically Pair Pr
 
 ## Hansel D'Cruz
 
-- **Email:** sc222hd@leeds.ac.uk
+- **Email:** sc22hd@leeds.ac.uk
 - **GitHub:** [hansel-uol](https://github.com/hansel-uol)
