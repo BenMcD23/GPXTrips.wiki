@@ -80,3 +80,16 @@ The tutorials that follow are based of the assumption that the user starts on ou
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/a150b0de-79d2-4100-bab8-dc000fa9c004)
 4. Tick 'Display' for any routes that you would like to view 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/24d35ddd-c460-407c-b43a-246929d22f1e)
+
+## Adding your own routes and viewing statistics
+1. Click 'View & Manage GPX Routes'
+2. Click on Browse Files to select your gpx file.
+![image](https://ucarecdn.com/8fbcc9db-0b84-4ce4-9a92-07321b74359c/Upload_Routes.png)
+3. Access your routes by downloading them.
+![image](https://ucarecdn.com/e740322a-f481-4df4-b646-f5fe70d6de7b/Download.png)
+4. View routing statistics and delete your own route if you wish.
+![image](https://ucarecdn.com/0d88621d-7824-4bec-9ae7-75ae5134c9f7/Route_Information_Delete.png)
+5. View your routes on the map with labels differentiating multiple routes.
+![image](https://ucarecdn.com/904b8ce2-b70e-4beb-9fe8-53b058cf766c/Route_With_Label.png)
+6. View multiple routes at once.
+![image](https://ucarecdn.com/4cfbb750-3c2d-4fe1-bbc4-3cbc57fc9292/All_Routes.png)
