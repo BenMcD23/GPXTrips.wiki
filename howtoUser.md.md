@@ -12,6 +12,7 @@ The tutorials that follow are based of the assumption that the user starts on ou
 - [Changing payment tarrifs](#Changing-payment-tarrifs)
 - [Adding and managing friends](#Adding-and-managing-friends)
 - [Viewing your friends' routes](#Viewing-your-friends-routes)
+- [Uploading Routes and Viewing their Statistics](#Adding-your-own-routes-and-viewing-statistics)
 
 ## Creating an account
 1. On the login/landing page click the "create one" link as shown in the image below. This will direct the user to the registration page.
