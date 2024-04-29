@@ -34,7 +34,7 @@ The tutorials that follow are based of the assumption that the user starts on ou
 1. Click on the "payment plans" navbar link in the left-hand card on the login page as highlighted below:
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/b0cb9a54-35dd-4728-b7bd-998a9393c34d)
 2. Upon clicking that link, the user should be able to see all payment plan information as pictured below:
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/2dbb09b8-64cf-4636-a7f0-f99ce4b9577f)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/399a5196-98d9-450e-86a6-079fe288a3d0)
 
 ## Starting a subscription
 
