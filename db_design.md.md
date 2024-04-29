@@ -36,6 +36,10 @@ Integrating with subscription management services like Stripe required additiona
 ## SubscriptionStats
 As our application evolved, we decided to create a separate table for historical analysis of the subscriptions rather than relying solely on ad-hoc queries. This choice was decided by the team after considering the need for scalability - since as subscriptions grow, it becomes more computationally expensive to perform multiple complex queries on the subscriptions table. Additionally, data retrieval becomes easier as we can create helper functions such as `add_to_stats(subCost)` or `get_current_buisness_week()` to modularise the code better, as well as create an association with the other tables indirectly.
 
+## Friendship
+
+## FriendRequest
+
 # Final database design
 ![UML Database Diagram](https://ucarecdn.com/b671b678-bfc1-4235-a589-dd1c323a30a8/New_Database_Design.png)
 
