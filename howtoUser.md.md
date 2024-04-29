@@ -63,7 +63,8 @@ The tutorials that follow are based of the assumption that the user starts on ou
 
 ## Adding and managing friends
 
-1. Navigate to 'Friends' on navigation bar.
+1. Click on the 'Friends' link on navigation bar:
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/3e581b9f-2825-4782-8525-4fa3acef9d61)
 2. Add friends by selecting 'Search' and searching their email address:
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/d95bb450-b683-41ff-a55a-0edcb72f29b9)
 3. Click add friend.
