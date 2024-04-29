@@ -38,36 +38,37 @@ The tutorials that follow are based of the assumption that the user starts on ou
 
 ## Starting a subscription
 
-1. Register or log in to your account
-2. Select your chosen subscription plan and click subscribe
+1. Register or log in to your account (See Tutorial Above).
+2. Select your chosen subscription plan and click subscribe:
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/1ae60816-7e28-4188-8221-86f0e429ad31)
 
-3. Complete Stripe payment form and click subscribe
+3. Complete Stripe payment form and click subscribe:
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/051d553c-b3ea-4f46-9787-19a12b4bc744)
 
 
 ## Cancelling your subscription
 
-1. Select 'Profile' on navigation bar
-2. Click 'Cancel subscription'
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/916f4a44-079e-449b-ac1a-f6bf67e4014c)
+1. Click on 'Profile' on navigation bar:
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/29d047d9-0ddc-4316-b19e-51450c3933f1)
+2. The user will now be on the profile page. They should now click 'Cancel subscription':
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/94fff780-5a74-452f-a0ee-365e89893a35)
 
-## Changing payment tarrifs
 
-1. Cancel your subscription as above
-2. Click 'Renew Subscription'
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/700e2852-d62a-4465-98c0-330c1af79486)
+## Changing payment tariffs
 
-3. Start a new subscription to your desired plan as above
+1. Cancel your subscription (as above).
+2. Click on the 'Renew Subscription' button, which will redirect the user to choose a 'new' subscription:
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/8d28a63e-8063-4d80-bd39-64595419c63c)
+3. Refer to tutorial [Starting a Subscription](#Starting-a-subscription) if help required with this.
 
 ## Adding and managing friends
 
-1. Navigate to 'Friends' on navigation bar
-2. Add friends by selecting 'Search' and searching their email address
+1. Navigate to 'Friends' on navigation bar.
+2. Add friends by selecting 'Search' and searching their email address:
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/d95bb450-b683-41ff-a55a-0edcb72f29b9)
-3. Click add friend
-4. The other user must accept your request
-5. Accept or decline any incoming requests by clicking 'Incoming Requests'
+3. Click add friend.
+4. The other user must accept your request.
+5. Accept or decline any incoming requests by clicking 'Incoming Requests'.
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/45dd6f37-696e-441b-ba65-dbf7449c5e07)
 6. View friends by clicking 'My Friends'
 7. Remove friends by clicking 'Remove'
