@@ -43,7 +43,7 @@ The tutorials that follow are based of the assumption that the user starts on ou
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/1ae60816-7e28-4188-8221-86f0e429ad31)
 
 3. Complete Stripe payment form and click subscribe
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/8de6a5b3-2f80-42f7-9014-3893a86a33e5)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/051d553c-b3ea-4f46-9787-19a12b4bc744)
 
 
 ## Cancelling your subscription
