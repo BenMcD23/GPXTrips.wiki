@@ -40,7 +40,7 @@ The tutorials that follow are based of the assumption that the user starts on ou
 
 1. Register or log in to your account
 2. Select your chosen subscription plan and click subscribe
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/18d36e02-8a17-426c-a4bc-835a155dabd5)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/1ae60816-7e28-4188-8221-86f0e429ad31)
 
 3. Complete Stripe payment form and click subscribe
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/8de6a5b3-2f80-42f7-9014-3893a86a33e5)
