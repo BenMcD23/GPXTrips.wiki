@@ -1,6 +1,6 @@
 ### Database Design Documentantion
 
-# Initial Design plan:
+# Initial Design plan
 
 ![UML Database Diagram](https://ucarecdn.com/f7716de7-7218-4418-841a-7e903f8ca979/Screenshot20240219at134255.png)
 
@@ -15,7 +15,7 @@ Note: Passwords in the `password_hash` column are hashed using Werkzeug's hashin
 
 ![Method Interface](https://ucarecdn.com/3f929feb-3308-4e76-b330-20efdf88f18d/Screenshot20240219at134850.png)
 
-# Developments during the progression of the project:
+# Developments during the progression of the project
 
 ## Distinguishing active and inactive user accounts
 During our group discussions, we realized the requirement of being able to distinguish between active and inactive user accounts. This distinction helps us in managing the user access and permissions for out database depending on whether they have a subscription or not. Rather than deleting the users account, we simply deactivate it after the duration of their subscription has ended.
