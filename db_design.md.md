@@ -1,6 +1,6 @@
 ### Database Design Documentantion
 
-# Initial Design plan
+# Initial Design
 
 ![UML Database Diagram](https://ucarecdn.com/f7716de7-7218-4418-841a-7e903f8ca979/Screenshot20240219at134255.png)
 
