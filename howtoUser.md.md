@@ -65,15 +65,12 @@ The tutorials that follow are based of the assumption that the user starts on ou
 
 1. Click on the 'Friends' link on navigation bar:
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/3e581b9f-2825-4782-8525-4fa3acef9d61)
-2. Add friends by selecting 'Search' and searching their email address:
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/d95bb450-b683-41ff-a55a-0edcb72f29b9)
-3. Click add friend.
-4. The other user must accept your request.
-5. Accept or decline any incoming requests by clicking 'Incoming Requests'.
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/45dd6f37-696e-441b-ba65-dbf7449c5e07)
-6. View friends by clicking 'My Friends'
-7. Remove friends by clicking 'Remove'
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124249734/4f6e2a5f-4057-46bc-8685-b52a46f6618a)
+2. Add friends by selecting 'Search', searching their email address and clicking "add friend". the other user must then accept your request (see below):
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/da63a6fe-0faa-41c1-bfc2-6685a4b126a3)
+3. Accept or decline any incoming requests by clicking 'Incoming Requests'.
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/52d8c7c1-d4a6-4771-b754-35a5b8259e6a)
+4. View friends by clicking 'My Friends'. If wish to remove a friend, click on the "Remove" button corresponding to the user that you wish to delete from your friends:
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-17/assets/124084153/3580720e-4fe1-41b6-8b5f-db8b934248bb)
 
 ## Viewing your friends' routes
 
