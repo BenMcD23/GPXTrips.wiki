@@ -29,8 +29,6 @@ As we developed our understanding of the Stripe API, we realised we needed a way
 ## Subscription Customer ID and Active Status
 Integrating with subscription management services like Stripe required additional attributes to track subscription-related information. By including the customer_id attribute in the Subscription class, we established a link between subscriptions in our system and their corresponding customer profiles on Stripe, similar to how we did in the Plan model.
 
-> Add motivations for SubscriptionStats, Friendship, FriendRequest rather than using database queries to find stats, etc.
-
 # Additional Tables added
 
 ## SubscriptionStats
@@ -42,6 +40,3 @@ As our application evolved, we decided to create a separate table for historical
 
 # Final database design
 ![UML Database Diagram](https://ucarecdn.com/b671b678-bfc1-4235-a589-dd1c323a30a8/New_Database_Design.png)
-
-
-*Footnote: There is a possibility of adding a future entity, such as a `Purchases` table, to handle additional functionality related to user purchases.*
